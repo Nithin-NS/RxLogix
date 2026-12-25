@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-import { mkdirSync } from 'node:fs'
+import { existsSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 export type Row = Record<string, unknown>
@@ -43,7 +43,11 @@ export function atomic<T>(fn:()=>T) {
   try { const result=fn(); db.exec('COMMIT'); return result }
   catch (error) { db.exec('ROLLBACK'); throw error }
 }
-export function initialized() { return Boolean(getRow('migration',1)) }
+export function initialized() {
+  // Public requests on a read-only serverless deployment must not create a local database.
+  if (!connection && !existsSync(resolve(process.env.RX_CMS_DIR || '.data', 'website.sqlite'))) return false
+  return Boolean(getRow('migration',1))
+}
 export function claimsMap() {
   return new Map(rows('claims').map(c => [String(c.id), { ...c, id: String(c.id) }]))
 }

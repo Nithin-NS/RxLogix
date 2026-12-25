@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowUpRight } from 'lucide-vue-next'
+import { ArrowUpRight } from '@lucide/vue'
 import { products as stockProducts, groups, groupKeys, productPath, type Group } from '~~/shared/registry'
 const { current, locale, words, path } = useSite()
 const route = useRoute()

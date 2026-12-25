@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { trainingCases } from '~~/shared/scenarios'
-import { ArrowRight, ArrowUpRight } from 'lucide-vue-next'
+import { ArrowRight, ArrowUpRight } from '@lucide/vue'
 import { domainPath, productPath, findProduct, type Domain } from '~~/shared/registry'
 import type { CatalogOverrides } from '~~/shared/catalog'
 const props = defineProps<{ domain?: Domain }>()

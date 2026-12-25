@@ -1,0 +1,89 @@
+{
+  "@fontsource-variable/noto-sans-jp": {
+    "wanted": "5.3.2",
+    "latest": "5.3.2",
+    "dependent": "rxlogix-website"
+  },
+  "@huggingface/transformers": {
+    "wanted": "3.8.1",
+    "latest": "4.3.2",
+    "dependent": "rxlogix-website"
+  },
+  "@js-temporal/polyfill": {
+    "wanted": "0.5.1",
+    "latest": "0.5.1",
+    "dependent": "rxlogix-website"
+  },
+  "@nuxtjs/i18n": {
+    "wanted": "10.8.0",
+    "latest": "10.8.0",
+    "dependent": "rxlogix-website"
+  },
+  "@tailwindcss/vite": {
+    "wanted": "4.3.5",
+    "latest": "4.3.5",
+    "dependent": "rxlogix-website"
+  },
+  "@types/node": {
+    "current": "24.19.5",
+    "wanted": "24.19.5",
+    "latest": "26.6.12",
+    "dependent": "rxlogix-website",
+    "location": "C:\\Users\\nitin\\Downloads\\rxlogix-website\\node_modules\\@types\\node"
+  },
+  "lucide-vue-next": {
+    "wanted": "0.468.0",
+    "latest": "1.0.0",
+    "dependent": "rxlogix-website"
+  },
+  "motion-v": {
+    "wanted": "1.10.3",
+    "latest": "2.15.0",
+    "dependent": "rxlogix-website"
+  },
+  "nodemailer": {
+    "wanted": "11.2.0",
+    "latest": "11.2.0",
+    "dependent": "rxlogix-website"
+  },
+  "nuxt": {
+    "wanted": "4.7.1",
+    "latest": "4.7.1",
+    "dependent": "rxlogix-website"
+  },
+  "pg": {
+    "wanted": "8.23.1",
+    "latest": "8.23.1",
+    "dependent": "rxlogix-website"
+  },
+  "reka-ui": {
+    "wanted": "2.13.0",
+    "latest": "2.13.0",
+    "dependent": "rxlogix-website"
+  },
+  "sanitize-html": {
+    "wanted": "2.19.0",
+    "latest": "2.19.0",
+    "dependent": "rxlogix-website"
+  },
+  "sharp": {
+    "wanted": "0.34.5",
+    "latest": "0.35.6",
+    "dependent": "rxlogix-website"
+  },
+  "tailwindcss": {
+    "wanted": "4.3.5",
+    "latest": "4.3.5",
+    "dependent": "rxlogix-website"
+  },
+  "web-vitals": {
+    "wanted": "6.2.3",
+    "latest": "6.2.3",
+    "dependent": "rxlogix-website"
+  },
+  "zod": {
+    "wanted": "4.6.7",
+    "latest": "4.6.7",
+    "dependent": "rxlogix-website"
+  }
+}

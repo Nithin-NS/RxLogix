@@ -15,10 +15,10 @@ export default defineNuxtConfig({
   vite: { plugins: [tailwindcss() as never] },
   typescript: { strict: true, typeCheck: false },
   nitro: {
-    // Bundle the HTML parsers on Windows where Nitro cannot always link their nested versions.
-    externals: process.platform === 'win32' ? {
+    // Bundle each parser with its consumer so serverless tracing cannot substitute a different module format.
+    externals: {
       inline: ['sanitize-html', 'html-to-text', '@selderee/plugin-htmlparser2', 'htmlparser2', 'domhandler', 'domutils', 'dom-serializer', 'domelementtype', 'entities', 'escape-string-regexp'],
-    } : {},
+    },
     compressPublicAssets: { gzip: true, brotli: true },
     serverAssets: [{ baseName: 'development-media', dir: './infrastructure/fixtures/media' }],
   },

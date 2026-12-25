@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Play } from 'lucide-vue-next'
+import { Play } from '@lucide/vue'
 import scenes from '~~/infrastructure/fixtures/media-scenes.json'
 const props = withDefaults(defineProps<{
   poster: string; source?: string; captions?: string; transcript?: string; development?: boolean

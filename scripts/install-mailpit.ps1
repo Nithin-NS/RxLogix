@@ -11,4 +11,4 @@ $dest=Join-Path $root 'mailpit'
 if (!(Test-Path -LiteralPath (Join-Path $dest 'mailpit.exe'))) {
   Expand-Archive -LiteralPath $archive -DestinationPath $dest
 }
-Write-Output 'Mailpit installed. Run pnpm mailpit to open the local service.'
+Write-Output 'Mailpit installed. Run npm run mailpit to open the local service.'

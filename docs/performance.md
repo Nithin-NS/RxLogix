@@ -19,7 +19,7 @@ Production assets are precompressed with gzip and Brotli. Japanese pages preload
 
 The full run preceded the final safe-environment default and responsive portrait changes. A subsequent waterfall check of the Japanese Company page on the final build recorded 2,678 ms.
 
-Run `pnpm build`, start `node .output/server/index.mjs` on port 3001 with `NUXT_PUBLIC_ENVIRONMENT=development`, then run `pnpm test:performance`. The test writes a new results file. Set `PERFORMANCE_BASE_URL` to use another local origin. Use `node scripts/performance-profile.mjs` to inspect an individual waterfall.
+Run `npm run build`, start `node .output/server/index.mjs` on port 3001 with `NUXT_PUBLIC_ENVIRONMENT=development`, then run `npm run test:performance`. The test writes a new results file. Set `PERFORMANCE_BASE_URL` to use another local origin. Use `node scripts/performance-profile.mjs` to inspect an individual waterfall.
 
 ## Field monitoring
 

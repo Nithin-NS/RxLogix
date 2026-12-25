@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { LayoutDashboard, Files, ChartNoAxesCombined, Check, Layers } from 'lucide-vue-next'
+import { LayoutDashboard, Files, ChartNoAxesCombined, Check, Layers } from '@lucide/vue'
 import type { Product } from '~~/shared/registry'
 import { examples } from '~~/shared/examples'
 defineProps<{ product: Product }>()

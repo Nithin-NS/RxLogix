@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, Plus } from 'lucide-vue-next'
+import { ArrowRight, Plus } from '@lucide/vue'
 import type { Product } from '~~/shared/registry'
 import { productPath } from '~~/shared/registry'
 const props = defineProps<{ product:Product; demo:string }>()

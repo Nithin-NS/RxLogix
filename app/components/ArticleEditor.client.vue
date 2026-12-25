@@ -5,7 +5,7 @@ import Image from '@tiptap/extension-image'
 import TextAlign from '@tiptap/extension-text-align'
 import Highlight from '@tiptap/extension-highlight'
 import {TableKit} from '@tiptap/extension-table'
-import { Undo2,Redo2,Bold,Italic,Underline,Strikethrough,Highlighter,List,ListOrdered,Quote,Code,Link2,ImagePlus,Table2,AlignLeft,AlignCenter,AlignRight,Minus,RemoveFormatting,Maximize2,Minimize2,Eye,Pencil } from 'lucide-vue-next'
+import { Undo2,Redo2,Bold,Italic,Underline,Strikethrough,Highlighter,List,ListOrdered,Quote,Code,Link2,ImagePlus,Table2,AlignLeft,AlignCenter,AlignRight,Minus,RemoveFormatting,Maximize2,Minimize2,Eye,Pencil } from '@lucide/vue'
 import {parseArticle,encodeArticle,validLink,picturePattern} from '~~/shared/article'
 const props=defineProps<{value:string;section:string;label:string;required?:boolean}>()
 const emit=defineEmits<{update:[value:string]}>()

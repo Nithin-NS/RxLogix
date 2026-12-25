@@ -4,39 +4,39 @@ This repository contains the Nuxt 4 website, a local content and search stack, a
 
 ## Local website
 
-Use Node 24 and pnpm 11.25.0.
+Use Node 24.15 or newer in the 24.x series with npm 11.
 
 ```powershell
-pnpm install --frozen-lockfile
-pnpm seed
-pnpm demo:populate  # optional bilingual development samples
-pnpm setup:translation
-pnpm dev
+npm ci
+npm run seed
+npm run demo:populate  # optional bilingual development samples
+npm run setup:translation
+npm run dev
 ```
 
 Open http://localhost:3000. The default development mode uses SQLite under `.data`, with no external credentials. Visit PV Signal, select Request a Demo, enter synthetic contact details and inspect the private receipt. The worker writes deliveries to a separate local SQLite sink.
 
 ```powershell
-pnpm worker --once
-pnpm typecheck
-pnpm lint
-pnpm test
-pnpm exec playwright install chromium
-pnpm test:e2e
-pnpm build
+npm run worker -- --once
+npm run typecheck
+npm run lint
+npm run test
+npm exec -- playwright install chromium
+npm run test:e2e
+npm run build
 ```
 
 Keep `.data` private. Do not enter real patient or customer information. Browser tests create synthetic requests.
 
-For a cold-load audit, serve `.output/server/index.mjs` on port 3001 and run `pnpm test:performance`. Results are written to [performance results](docs/performance-results.json).
+For a cold-load audit, serve `.output/server/index.mjs` on port 3001 and run `npm run test:performance`. Results are written to [performance results](docs/performance-results.json).
 
 The Japanese first-load font is a variable Noto Sans JP subset. Its [SIL license](public/fonts/OFL-NotoSansJP.txt) is included. After changing Japanese copy, download the [Noto Sans JP variable TTF](https://github.com/google/fonts/blob/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf) and run `node scripts/subset-japanese-font.mjs path/to/NotoSansJP.ttf`. The script selects characters used in the application and shared content. Other characters use the full Noto Sans JP fallback.
 
 ## Local Nuxt admin
 
-Run `pnpm seed` once for a fresh development database, then `pnpm dev`. Visit [Admin](http://127.0.0.1:3000/admin) to set your local password. Existing records are preserved. See the [editing guide](docs/editor-guide.md). The admin and SQLite form inboxes run in the local development server. Docker is optional for PostgreSQL and Meilisearch.
+Run `npm run seed` once for a fresh development database, then `npm run dev`. Visit [Admin](http://127.0.0.1:3000/admin) to set your local password. Existing records are preserved. See the [editing guide](docs/editor-guide.md). The admin and SQLite form inboxes run in the local development server. Docker is optional for PostgreSQL and Meilisearch.
 
-Run the isolated dashboard checks with `pnpm build` followed by `node scripts/test-admin.mjs` on a free port 3015.
+Run the isolated dashboard checks with `npm run build` followed by `node scripts/test-admin.mjs` on a free port 3015.
 
 ## Structure
 

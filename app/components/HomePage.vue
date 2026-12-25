@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowUpRight, ArrowRight } from 'lucide-vue-next'
+import { ArrowUpRight, ArrowRight } from '@lucide/vue'
 import { groups, groupKeys, productPath, domainPath } from '~~/shared/registry'
 import type { CompanyEntry } from '~~/shared/company'
 import { resourcePath } from '~~/shared/resources'

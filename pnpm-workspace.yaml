@@ -1,8 +1,0 @@
-allowBuilds:
-  esbuild: true
-  onnxruntime-node: false
-  protobufjs: false
-  sharp: false
-overrides:
-  "sanitize-html>htmlparser2": "10.0.0"
-

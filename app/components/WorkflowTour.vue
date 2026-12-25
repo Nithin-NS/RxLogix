@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Play, Pause, RotateCcw } from 'lucide-vue-next'
+import { Play, Pause, RotateCcw } from '@lucide/vue'
 import { examples } from '~~/shared/examples'
 import type {Product} from '~~/shared/registry'
 const props=defineProps<{product:Product}>()

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, CalendarPlus, ChevronDown } from 'lucide-vue-next'
+import { ArrowRight, CalendarPlus, ChevronDown } from '@lucide/vue'
 import { formats, products, domains, productPath } from '~~/shared/registry'
 import { isCurrentEvent, type Resource } from '~~/shared/resources'
 import scenes from '~~/infrastructure/fixtures/media-scenes.json'

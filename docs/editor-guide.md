@@ -99,6 +99,6 @@ Click Author to browse user names, or type to filter and choose with the arrow k
 
 ## Bilingual demo collections
 
-On a fresh local database run `pnpm seed`, then `pnpm demo:populate`. Existing installations only need the second command once. Refresh the site after populating. The command takes a database snapshot before inserting examples and records completion so rerunning it preserves edits and deletions. Keep snapshots and uploads private.
+On a fresh local database run `npm run seed`, then `npm run demo:populate`. Existing installations only need the second command once. Refresh the site after populating. The command takes a database snapshot before inserting examples and records completion so rerunning it preserves edits and deletions. Keep snapshots and uploads private.
 
 Open [Admin](http://127.0.0.1:3000/admin) and select a collection. Open an entry, edit both language versions as needed, save and follow the public link. The new podcast entries have transcripts only. The extra accounts are disabled and the inbox examples do not send messages. Approval-sensitive examples remain drafts. Replace the fictional material and obtain approval before launch.

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { SearchEntry } from '~~/shared/search'
 import type { CompanyEntry } from '~~/shared/company'
-import { ArrowUpRight } from 'lucide-vue-next'
+import { ArrowUpRight } from '@lucide/vue'
 const { current, locale, words, path } = useSite()
 const route = useRoute(), router = useRouter()
 const query = ref(typeof route.query.q === 'string' ? route.query.q : '')

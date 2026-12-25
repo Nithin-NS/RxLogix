@@ -12,5 +12,5 @@ export default defineConfig({
     ...(process.env.PLAYWRIGHT_EDGE === '1' ? [{ name: 'edge-desktop', use: { ...devices['Desktop Edge'], channel: 'msedge' } }] : []),
     ...(process.env.PLAYWRIGHT_CHROME === '1' ? [{ name: 'chrome-desktop', use: { ...devices['Desktop Chrome'], channel: 'chrome' } }] : []),
   ],
-  webServer: process.env.PLAYWRIGHT_BASE_URL ? undefined : { command: 'pnpm dev', url: 'http://127.0.0.1:3000', reuseExistingServer: true, timeout: 120000 },
+  webServer: process.env.PLAYWRIGHT_BASE_URL ? undefined : { command: 'npm run dev', url: 'http://127.0.0.1:3000', reuseExistingServer: true, timeout: 120000 },
 })

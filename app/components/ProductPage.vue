@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-vue-next'
+import { ArrowRight, ArrowUpRight, ChevronDown } from '@lucide/vue'
 import { findProduct, productPath, groups, type Product } from '~~/shared/registry'
 import type { CatalogOverrides } from '~~/shared/catalog'
 import { resourcePath } from '~~/shared/resources'

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {ChevronDown,Check} from 'lucide-vue-next'
+import {ChevronDown,Check} from '@lucide/vue'
 import type {FormRow} from '~~/shared/admin'
 const props=defineProps<{label:string;users:FormRow[];value:string}>()
 const emit=defineEmits<{choose:[name:string]}>()

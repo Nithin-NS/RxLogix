@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { FileText, SearchCheck, Check, ArrowDownRight } from 'lucide-vue-next'
+import { FileText, SearchCheck, Check, ArrowDownRight } from '@lucide/vue'
 const { words, locale } = useSite()
 </script>
 

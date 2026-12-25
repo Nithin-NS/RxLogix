@@ -3,7 +3,7 @@ const catalog=useCatalog()
 const products=computed(()=>catalog.value.products)
 const domains=computed(()=>catalog.value.domains)
 import { countryCodes, demoSchema } from '~~/shared/demo'
-import { ArrowRight } from 'lucide-vue-next'
+import { ArrowRight } from '@lucide/vue'
 const { locale, words, path } = useSite()
 const config = useRuntimeConfig()
 const route = useRoute()

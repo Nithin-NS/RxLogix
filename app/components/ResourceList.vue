@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowUpRight } from 'lucide-vue-next'
+import { ArrowUpRight } from '@lucide/vue'
 import { formats } from '~~/shared/registry'
 import { isCurrentEvent,resourcePath, type Resource } from '~~/shared/resources'
 defineProps<{ items: Resource[] }>()

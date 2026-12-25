@@ -4,7 +4,7 @@ import vue from 'eslint-plugin-vue'
 import vueParser from 'vue-eslint-parser'
 import globals from 'globals'
 export default [
-  { ignores: ['node_modules/**', '.nuxt/**', '.output/**', '.data/**', 'output/**', 'test-results/**', 'playwright-report/**'] },
+  { ignores: ['node_modules/**', '.nuxt/**', '.output/**', '.vercel/**', '.data/**', 'output/**', 'test-results/**', 'playwright-report/**'] },
   js.configs.recommended,
   ...ts.configs.recommended,
   ...vue.configs['flat/essential'],

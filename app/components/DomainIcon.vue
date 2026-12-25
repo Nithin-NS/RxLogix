@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { HeartPulse, PawPrint, Stethoscope, Sparkles, ShieldCheck, Microscope, MessageSquareText, Pill } from 'lucide-vue-next'
+import { HeartPulse, PawPrint, Stethoscope, Sparkles, ShieldCheck, Microscope, MessageSquareText, Pill } from '@lucide/vue'
 defineProps<{ index: number }>()
 const icons = [HeartPulse, PawPrint, Stethoscope, Sparkles, ShieldCheck, Microscope, MessageSquareText, Pill]
 </script>

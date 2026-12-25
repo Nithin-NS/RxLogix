@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { DialogRoot, DialogTrigger, DialogPortal, DialogOverlay, DialogContent, DialogTitle, DialogDescription, DialogClose } from 'reka-ui'
-import { MapPin, ArrowUpRight } from 'lucide-vue-next'
+import { MapPin, ArrowUpRight } from '@lucide/vue'
 import { companyPages } from '~~/shared/registry'
 import type { CompanyEntry } from '~~/shared/company'
 const { current, locale, words, path } = useSite()

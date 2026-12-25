@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ListFilter,Network,PanelsTopLeft,Waypoints,ListChecks,Send,Handshake,ShieldAlert,ChartPie,FlaskConical,Lightbulb,Scale,Wallet,TrendingUp,Landmark,Files,ChartNoAxesCombined,Activity,Database,Building2,BookOpen,Newspaper,UsersRound,Video,MapPin,BriefcaseBusiness,CalendarDays,Mic,ShieldCheck,BrainCircuit,Layers,Presentation,Mail,ArrowUpRight, Search, ChevronDown, Menu, X, Languages } from 'lucide-vue-next'
+import { ListFilter,Network,PanelsTopLeft,Waypoints,ListChecks,Send,Handshake,ShieldAlert,ChartPie,FlaskConical,Lightbulb,Scale,Wallet,TrendingUp,Landmark,Files,ChartNoAxesCombined,Activity,Database,Building2,BookOpen,Newspaper,UsersRound,Video,MapPin,BriefcaseBusiness,CalendarDays,Mic,ShieldCheck,BrainCircuit,Layers,Presentation,Mail,ArrowUpRight, Search, ChevronDown, Menu, X, Languages } from '@lucide/vue'
 import { motion, AnimatePresence } from 'motion-v'
 import { groups, groupKeys, formats, companyPages, valuePages, productPath, domainPath, type Group } from '~~/shared/registry'
 

@@ -1,0 +1,11 @@
+.data
+.env*
+.nuxt
+.output
+node_modules
+output
+test-results
+playwright-report
+coverage
+*.log
+*.xlsx

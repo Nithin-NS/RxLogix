@@ -42,7 +42,7 @@ Repeat for safety in separate new databases. Restore media into a new private st
 ## Release and rollback
 
 1. Obtain Brand, Product, Legal, Privacy, Safety, IT and Revenue Operations sign-off. Review the [approval checklist](approvals.md).
-2. Import the legacy URL, download, backlink and traffic exports into `docs/redirects.csv`. Mark each source keep, redirect or retire. Run `pnpm exec tsx scripts/check-migration.ts --strict --sync`. Confirm each redirect is a single 301 and review retired URLs separately.
+2. Import the legacy URL, download, backlink and traffic exports into `docs/redirects.csv`. Mark each source keep, redirect or retire. Run `npm exec -- tsx scripts/check-migration.ts --strict --sync`. Confirm each redirect is a single 301 and review retired URLs separately.
 3. Run CI, the browser matrix, accessibility checks, native review, the human study and a staging restore. Validate structured data and the public sitemap.
 4. Back up the current site and configuration. Record the prior deploy artifact, database version, certificate, DNS plan, owners and rollback criteria. Rehearse restoring the prior site and test a sandbox demo receipt before any authorized DNS change.
 5. After an authorized release, verify key pages, redirects, search, both languages and sandbox delivery. Record receipt IDs and repeat at 24 hours. Escalate unresolved lead loss and use the rehearsed rollback.
@@ -51,9 +51,9 @@ No release, DNS change or live lead delivery has been authorized or performed he
 
 ## Monitoring
 
-Enable `NUXT_PUBLIC_PERFORMANCE_MONITORING` only after privacy approval. The Web Vitals client sends LCP, INP and CLS after optional consent. Run `pnpm exec tsx scripts/performance-report.ts` against the approved database for mobile 28-day p75 results. Fewer than 30 samples per metric is insufficient data. Targets are LCP 2.5 seconds, INP 200 milliseconds and CLS 0.1. Assign an owner to missed targets.
+Enable `NUXT_PUBLIC_PERFORMANCE_MONITORING` only after privacy approval. The Web Vitals client sends LCP, INP and CLS after optional consent. Run `npm exec -- tsx scripts/performance-report.ts` against the approved database for mobile 28-day p75 results. Fewer than 30 samples per metric is insufficient data. Targets are LCP 2.5 seconds, INP 200 milliseconds and CLS 0.1. Assign an owner to missed targets.
 
-Review event retention and aggregate campaign-to-opportunity reporting in Salesforce with Revenue Operations. The read-only `pnpm exec tsx scripts/sales-report.ts YYYY-MM` command uses an approved sandbox report endpoint. It returns source and campaign totals, qualified meetings per 100 requests, and pipeline amounts grouped by currency. The endpoint contract returns paginated `records` and a nullable `nextCursor` with fields defined in `shared/sales-report.ts`. No sales outcome is claimed before the sandbox trace is verified.
+Review event retention and aggregate campaign-to-opportunity reporting in Salesforce with Revenue Operations. The read-only `npm exec -- tsx scripts/sales-report.ts YYYY-MM` command uses an approved sandbox report endpoint. It returns source and campaign totals, qualified meetings per 100 requests, and pipeline amounts grouped by currency. The endpoint contract returns paginated `records` and a nullable `nextCursor` with fields defined in `shared/sales-report.ts`. No sales outcome is claimed before the sandbox trace is verified.
 
 ## Local dashboard backup
 
@@ -61,12 +61,12 @@ Stop the Nuxt server and worker before copying the complete private .data direct
 
 ### Local Japanese translation
 
-Run `pnpm setup:translation` once after installing packages on a new machine. The pinned Xenova M2M100 418M quantized model requires roughly 632 MB of downloads. Drafts and manually completed translations work without a model. The local CPU worker loads on first use and exits after three idle minutes. No content is sent to a translation service. Start the server from the project root or set RX_TRANSLATOR_ROOT to the absolute directory containing scripts/translate.mjs, node_modules and .data/translation. A standalone .output copy alone lacks these files.
+Run `npm run setup:translation` once after installing packages on a new machine. The pinned Xenova M2M100 418M quantized model requires roughly 632 MB of downloads. Drafts and manually completed translations work without a model. The local CPU worker loads on first use and exits after three idle minutes. No content is sent to a translation service. Start the server from the project root or set RX_TRANSLATOR_ROOT to the absolute directory containing scripts/translate.mjs, node_modules and .data/translation. A standalone .output copy alone lacks these files.
 
 If translation fails, the editor retains the unsaved form. Check the model installation, retry, or complete Japanese manually. Translation requests allow 50,000 characters of unique English text and a four-minute processing window. Review translations before public release.
 
 ### Windows development mail
 
-For a fresh Windows x64 checkout run `./scripts/install-mailpit.ps1` from PowerShell. It verifies the pinned v1.35.1 archive. Run `pnpm mailpit` or `pnpm dev` to start the local service. SMTP binds to 127.0.0.1 port 1025 and the inbox to 127.0.0.1 port 8025. The development server defaults to this unauthenticated loopback connection when no SMTP settings have been saved. Other SMTP servers still require TLS.
+For a fresh Windows x64 checkout run `./scripts/install-mailpit.ps1` from PowerShell. It verifies the pinned v1.35.1 archive. Run `npm run mailpit` or `npm run dev` to start the local service. SMTP binds to 127.0.0.1 port 1025 and the inbox to 127.0.0.1 port 8025. The development server defaults to this unauthenticated loopback connection when no SMTP settings have been saved. Other SMTP servers still require TLS.
 
 The service runs independently and stores up to 500 messages in .data/mailpit.db. Use synthetic submissions. To verify email after building, run `$env:TEST_MAILPIT='1'` then `node scripts/test-admin.mjs` in PowerShell. This test uses a temporary site database and leaves test messages in the local inbox.

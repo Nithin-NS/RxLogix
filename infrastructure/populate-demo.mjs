@@ -10,7 +10,7 @@ import {topics,people} from './demo-topics.mjs'
 import {cover} from './demo-covers.mjs'
 
 if(['production','staging'].includes(process.env.NUXT_PUBLIC_ENVIRONMENT)||process.env.NODE_ENV==='production')throw Error('Local development only')
-if(!initialized())throw Error('Run pnpm seed first')
+if(!initialized())throw Error('Run npm run seed first')
 const root=resolve(process.env.RX_CMS_DIR||'.data')
 const directory=resolve(root,'uploads/articles')
 const edition='editorial_demo_v1'
