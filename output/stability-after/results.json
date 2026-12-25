@@ -1,0 +1,146 @@
+[
+  {
+    "route": "/admin",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/careers/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/job_posts",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/careers/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/job_posts",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/platform/pv-signal/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/platform/pv-signal/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/insights/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/insights/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/ja/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/solutions/human-health/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/ja/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/solutions/human-health/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/news/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/request-a-demo/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/request-a-demo/",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/news/",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/insights",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/login",
+    "width": 390,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/insights",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  },
+  {
+    "route": "/admin/login",
+    "width": 1440,
+    "sum": 0,
+    "shifts": []
+  }
+]

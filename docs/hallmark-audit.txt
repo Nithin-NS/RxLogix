@@ -1,0 +1,133 @@
+app\assets\css\main.css
+  REFLEX 24b :49 padding: 12px 18px (off the 4px scale) on .skip-link | fix: Use the 4px spacing scale
+  REFLEX 24b :51 gap: 10px (off the 4px scale) on .button
+  REFLEX 24b :51 padding: 10px 20px (off the 4px scale) on .button
+  REFLEX 24b :57 gap: 9px (off the 4px scale) on .inline-link, .simple-links a
+  REFLEX 24b :64 gap: 7px (off the 4px scale) on .brand
+  REFLEX 24b :68 gap: 5px (off the 4px scale) on .nav-trigger
+  REFLEX 24b :68 padding: 12px 9px (off the 4px scale) on .nav-trigger
+  REFLEX 24b :71 gap: 3px (off the 4px scale) on .desktop-utilities
+  REFLEX 24b :72 padding-inline: 6px (off the 4px scale) on .language-link
+  REFLEX 24b :73 padding-inline: 15px (off the 4px scale) on .header-demo
+  REFLEX 24b :77 padding-block: 28px 34px (off the 4px scale) on .menu-content
+  REFLEX 24b :78 gap: 18px (off the 4px scale) on .menu-intro
+  REFLEX 24b :84 gap: 4px 22px (off the 4px scale) on .menu-links
+  REFLEX 24b :85 padding-block: clamp(46px, 5vw, 80px) (off the 4px scale) on .hero
+  REFLEX 24b :89 margin-top: 30px (off the 4px scale) on .hero-actions
+  REFLEX 24b :96 gap: 9px (off the 4px scale) on .visual-caption
+  REFLEX 24b :99 gap: 11px (off the 4px scale) on .visual-paper
+  REFLEX 24b :102 margin-top: 3px (off the 4px scale) on .visual-paper span, .visual-review span
+  REFLEX 24b :106 margin-top: 9px (off the 4px scale) on .detail-field
+  REFLEX 24b :106 padding: 6px 8px (off the 4px scale) on .detail-field
+  REFLEX 24b :115 padding: 25px 20px (off the 4px scale) on .stat-link
+  REFLEX 24b :121 padding-block: clamp(52px, 6vw, 94px) (off the 4px scale) on .section
+  REFLEX 24b :122 gap: 18px (off the 4px scale) on .section-heading
+  REFLEX 24b :122 margin-bottom: 30px (off the 4px scale) on .section-heading
+  REFLEX 24b :123 margin-top: 10px (off the 4px scale) on .section-heading p, .ai-section > div > p, .closing-inner p
+  REFLEX 24b :124 gap: 22px (off the 4px scale) on .task-grid
+  REFLEX 24b :134 margin-top: 18px (off the 4px scale) on .task-copy
+  REFLEX 24b :136 margin-top: 5px (off the 4px scale) on .product-name
+  REFLEX 24b :137 margin-top: 9px (off the 4px scale) on .task-link p
+  REFLEX 24b :144 gap: 50px (off the 4px scale) on .ai-section
+  REFLEX 24b :147 margin-bottom: 9px (off the 4px scale) on .example-note
+  REFLEX 24b :152 padding-block: 10px (off the 4px scale) on .simple-links a
+  REFLEX 24b :153 padding: 22px 0 (off the 4px scale) on .resource-row
+  REFLEX 24b :156 margin-top: 5px (off the 4px scale) on .resource-row p
+  REFLEX 24b :157 gap: 3px (off the 4px scale) on .resource-meta
+  REFLEX 24b :160 padding-top: 45px (off the 4px scale) on .site-footer
+  REFLEX 24b :162 padding-bottom: 35px (off the 4px scale) on .footer-main
+  REFLEX 24b :165 padding-block: 18px (off the 4px scale) on .footer-bottom
+  REFLEX 24b :168 padding: 26px (off the 4px scale) on .dialog-content
+  REFLEX 24b :170 gap: 10px (off the 4px scale) on .dialog-actions
+  REFLEX 24b :172 margin-block: 18px (off the 4px scale) on .media-dialog video
+  REFLEX 24b :173 margin-block: 15px (off the 4px scale) on .media-dialog details
+  REFLEX 24b :175 margin-top: 10px (off the 4px scale) on details p
+  REFLEX 24b :177 gap: 10px (off the 4px scale) on .header-inner
+  REFLEX 24b :178 padding-inline: 6px (off the 4px scale) on .nav-trigger
+  REFLEX 24b :178 gap: 3px (off the 4px scale) on .nav-trigger
+  REFLEX 24b :179 gap: 6px (off the 4px scale) on .header-actions
+  REFLEX 24b :186 gap: 10px (off the 4px scale) on .mobile-utility, .mobile-panel a
+  REFLEX 24b :195 gap: 26px (off the 4px scale) on .hero
+  REFLEX 24b :199 padding: 14px (off the 4px scale) on .visual-detail
+  REFLEX 24b :202 padding-block: 14px (off the 4px scale) on .stat-link
+  REFLEX 24b :212 padding-inline: 10px (off the 4px scale) on .header-demo
+  REFLEX 24b :214 gap: 25px (off the 4px scale) on .hero
+  REFLEX 24b :216 margin-top: 15px (off the 4px scale) on .hero-copy p
+  REFLEX 24b :218 padding-inline: 13px (off the 4px scale) on .hero-actions .button
+  REFLEX 24b :220 gap: 6px (off the 4px scale) on .visual-paper
+  REFLEX 24b :224 gap: 5px (off the 4px scale) on .detail-heading
+  REFLEX 24b :226 padding: 3px 5px (off the 4px scale) on .detail-field
+  REFLEX 24b :232 margin-bottom: 22px (off the 4px scale) on .section-heading
+  REFLEX 24b :234 gap: 26px (off the 4px scale) on .task-grid
+  REFLEX 24b :235 gap: 0 14px (off the 4px scale) on .domain-grid
+  REFLEX 24b :236 gap: 7px (off the 4px scale) on .domain-link
+  REFLEX 24b :239 gap: 22px (off the 4px scale) on .ai-section
+  REFLEX 24b :242 gap: 7px 12px (off the 4px scale) on .resource-row
+  REFLEX 24b :245 gap: 14px (off the 4px scale) on .footer-bottom > div, .footer-links
+  REFLEX 24b :250 gap: 10px (off the 4px scale) on .breadcrumbs
+  REFLEX 24b :250 padding-block: 22px (off the 4px scale) on .breadcrumbs
+  REFLEX 24b :253 gap: clamp(32px, 6vw, 90px) (off the 4px scale) on .product-hero, .form-layout
+  REFLEX 24b :257 margin-block: 20px 25px (off the 4px scale) on .lead
+  REFLEX 24b :258 padding: clamp(22px, 3.5vw, 48px) (off the 4px scale) on .product-illustration
+  REFLEX 24b :259 margin-bottom: 18px (off the 4px scale) on .product-illustration h2
+  REFLEX 24b :260 gap: 13px (off the 4px scale) on .workflow-step
+  REFLEX 24b :260 padding: 15px 0 (off the 4px scale) on .workflow-step
+  REFLEX 24b :265 padding: 10px 18px (off the 4px scale) on .step-tabs button
+  REFLEX 24b :268 margin-block: 18px (off the 4px scale) on .content-detail
+  REFLEX 24b :270 padding-left: 22px (off the 4px scale) on .content-detail ul
+  REFLEX 24b :272 padding-top: 25px (off the 4px scale) on .form-layout
+  REFLEX 24b :274 padding: clamp(20px, 3vw, 38px) (off the 4px scale) on .demo-form
+  REFLEX 24b :275 gap: 6px (off the 4px scale) on .field
+  REFLEX 24b :277 padding: 9px 12px (off the 4px scale) on .field input, .field select, .field textarea, .filter-control
+  REFLEX 24b :280 gap: 10px (off the 4px scale) on .check-field
+  REFLEX 24b :281 margin-top: 5px (off the 4px scale) on .check-field input
+  REFLEX 24b :283 padding-top: clamp(50px, 8vw, 120px) (off the 4px scale) on .receipt-page
+  REFLEX 24b :287 gap: 25px (off the 4px scale) on .product-hero, .form-layout
+  REFLEX 24b :288 padding-block: 12px 35px (off the 4px scale) on .product-hero
+  REFLEX 24b :290 margin-block: 12px 17px (off the 4px scale) on .lead
+  REFLEX 24b :294 gap: 9px (off the 4px scale) on .filter-bar
+  REFLEX 24b :294 margin-block: 25px (off the 4px scale) on .filter-bar
+  REFLEX 24b :295 padding: 8px 15px (off the 4px scale) on .filter-bar button, .architecture-groups button
+  REFLEX 24b :301 margin-top: 5px (off the 4px scale) on .directory-row p
+  REFLEX 24b :304 margin-block: 25px (off the 4px scale) on .architecture
+  REFLEX 24b :305 padding: 14px (off the 4px scale) on .architecture-layer
+  REFLEX 24b :306 gap: 10px (off the 4px scale) on .architecture-groups
+  REFLEX 24b :306 padding: 15px 0 (off the 4px scale) on .architecture-groups
+  REFLEX 24b :307 gap: 14px (off the 4px scale) on .connection-row
+  REFLEX 24b :307 padding: 15px 0 (off the 4px scale) on .connection-row
+  REFLEX 24b :311 gap: 6px 12px (off the 4px scale) on .directory-row
+  REFLEX 24b :327 padding-block: 18px (off the 4px scale) on .comparison
+  REFLEX 24b :331 gap: 10px (off the 4px scale) on .search-form
+  REFLEX 24b :334 margin-block: 14px 4px (off the 4px scale) on .resource-date
+  REFLEX 24b :335 margin-top: 22px (off the 4px scale) on .inner-page .simple-links
+  REFLEX 24b :339 gap: 6px (off the 4px scale) on .visual-paper
+  REFLEX 24b :339 padding: 9px (off the 4px scale) on .visual-paper
+  REFLEX 24b :340 padding: 9px (off the 4px scale) on .visual-detail
+  WARN 3 :106 side stripe border-left: 3px solid var(--orange-bright) on .detail-field | fix: Hairline all round, none, or an accent square
+  WARN F6 :230 numeric selector .stat-link span at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+  WARN F7 :265 same container recipe on 7 selectors (.step-tabs button, .field input, .field select,…...) | fix: Vary weight, radius, or fill by role; not every box is the same box
+  WARN F24 :98 a hairline border under a wide soft shadow on .visual-paper, .visual-detail, .visual-review | fix: Commit to one: a defined edge, or elevation by shadow
+app\components\MediaDialog.vue
+  REFLEX 28b :25 video without poster | fix: Add a poster frame; guard: below the fold and not the LCP
+http://127.0.0.1:3000
+  REFLEX 39b :1 [1440px] control height outside 32 to 52px: button 22px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+  REFLEX 80 :1 [1440px] drawn illustration: figure.workflow-visual (602x474, 8 shapes); a.task-link (412x194, 20 shapes) | fix: A photograph (theme.mjs photos), the product built, or type at scale; SVG is for icons, logos and labelled charts or diagrams (imagery.md § 7)
+  WARN F26 :1 [375px] h3 "A connected case review example" ends on a stub | fix: text-wrap: balance on heads and pretty on body copy, or rewrite the line; a <br> goes only between phrases and is checked at 375
+app\components\AiPage.vue
+  WARN 49 :42 long clickable label "{{ groups[e.group][locale] }}" without nowrap | fix: Shorten the label or set nowrap
+app\components\DemoForm.vue
+  WARN 49 :88 long clickable label "{{ pending ? words.sending : words.…" without nowrap
+app\components\InquiryForm.vue
+  WARN 49 :40 long clickable label "{{ pending ? words.sending : words.…" without nowrap
+app\components\PlatformPage.vue
+  WARN 49 :45 long clickable label "{{ groups[g][locale] }} ({{ product…" without nowrap
+app\components\PreviewPage.vue
+  WARN 49 :42 long clickable label "{{ locale === 'ja' ? '実行' : 'Apply …" without nowrap
+app\components\ProductPage.vue
+  WARN 49 :42 long clickable label "{{ index + 1 }}. {{ locale === 'ja'…" without nowrap
+app\components\ResourcePage.vue
+  WARN 49 :100 long clickable label "{{ locale === 'ja' ? '予定' : 'Upcomi…" without nowrap
+  WARN 49 :101 long clickable label "{{ locale === 'ja' ? '過去' : 'Past' …" without nowrap
+app\components\ValuePage.vue
+  WARN 49 :73 long clickable label "{{ locale === 'ja' ? '文書を依頼' : 'Req…" without nowrap
+sloplint: 0 FAIL, 107 REFLEX, 14 WARN across 33 file(s) and 1 URL(s).

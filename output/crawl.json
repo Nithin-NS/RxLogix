@@ -1,0 +1,2798 @@
+{
+  "leads": [
+    {
+      "path": "/platform/",
+      "words": 10
+    },
+    {
+      "path": "/platform/architecture/",
+      "words": 10
+    },
+    {
+      "path": "/platform/pv-case-management/",
+      "words": 13
+    },
+    {
+      "path": "/platform/pv-triage/",
+      "words": 14
+    },
+    {
+      "path": "/platform/pv-gateway/",
+      "words": 9
+    },
+    {
+      "path": "/platform/pv-portal/",
+      "words": 9
+    },
+    {
+      "path": "/platform/pv-reports/",
+      "words": 13
+    },
+    {
+      "path": "/platform/pv-central/",
+      "words": 10
+    },
+    {
+      "path": "/platform/pv-quality/",
+      "words": 9
+    },
+    {
+      "path": "/platform/pv-publisher/",
+      "words": 10
+    },
+    {
+      "path": "/platform/pv-agreements/",
+      "words": 11
+    },
+    {
+      "path": "/platform/pv-signal/",
+      "words": 15
+    },
+    {
+      "path": "/platform/pv-risk-manager/",
+      "words": 10
+    },
+    {
+      "path": "/platform/pv-analytics/",
+      "words": 10
+    },
+    {
+      "path": "/platform/pv-clinical/",
+      "words": 14
+    },
+    {
+      "path": "/platform/pv-datahub/",
+      "words": 10
+    },
+    {
+      "path": "/solutions/",
+      "words": 10
+    },
+    {
+      "path": "/solutions/human-health/",
+      "words": 7
+    },
+    {
+      "path": "/solutions/human-health/",
+      "words": 15
+    },
+    {
+      "path": "/solutions/animal-health/",
+      "words": 9
+    },
+    {
+      "path": "/solutions/animal-health/",
+      "words": 15
+    },
+    {
+      "path": "/solutions/medical-devices/",
+      "words": 6
+    },
+    {
+      "path": "/solutions/medical-devices/",
+      "words": 16
+    },
+    {
+      "path": "/solutions/cosmetovigilance/",
+      "words": 6
+    },
+    {
+      "path": "/solutions/cosmetovigilance/",
+      "words": 15
+    },
+    {
+      "path": "/solutions/product-safety-complaints/",
+      "words": 7
+    },
+    {
+      "path": "/solutions/product-safety-complaints/",
+      "words": 15
+    },
+    {
+      "path": "/solutions/medical-affairs/",
+      "words": 5
+    },
+    {
+      "path": "/solutions/medical-affairs/",
+      "words": 15
+    },
+    {
+      "path": "/solutions/medical-inquiries/",
+      "words": 7
+    },
+    {
+      "path": "/solutions/medical-inquiries/",
+      "words": 14
+    },
+    {
+      "path": "/solutions/medication-errors/",
+      "words": 6
+    },
+    {
+      "path": "/solutions/medication-errors/",
+      "words": 16
+    },
+    {
+      "path": "/pvone-ai/",
+      "words": 10
+    },
+    {
+      "path": "/pvone-ai/agents/",
+      "words": 10
+    },
+    {
+      "path": "/pvone-ai/governance/",
+      "words": 10
+    },
+    {
+      "path": "/why-rxlogix/",
+      "words": 9
+    },
+    {
+      "path": "/build-vs-buy/",
+      "words": 8
+    },
+    {
+      "path": "/ownership-costs/",
+      "words": 8
+    },
+    {
+      "path": "/roi/",
+      "words": 9
+    },
+    {
+      "path": "/regulatory-adoption/",
+      "words": 7
+    },
+    {
+      "path": "/innovation/",
+      "words": 6
+    },
+    {
+      "path": "/trust/",
+      "words": 6
+    },
+    {
+      "path": "/interact/",
+      "words": 11
+    },
+    {
+      "path": "/case-studies/",
+      "words": 11
+    },
+    {
+      "path": "/webinars/",
+      "words": 11
+    },
+    {
+      "path": "/podcasts/",
+      "words": 11
+    },
+    {
+      "path": "/events/",
+      "words": 11
+    },
+    {
+      "path": "/publications/",
+      "words": 11
+    },
+    {
+      "path": "/insights/",
+      "words": 11
+    },
+    {
+      "path": "/news/",
+      "words": 11
+    },
+    {
+      "path": "/company/",
+      "words": 7
+    },
+    {
+      "path": "/locations/",
+      "words": 4
+    },
+    {
+      "path": "/careers/",
+      "words": 7
+    },
+    {
+      "path": "/partners/",
+      "words": 8
+    },
+    {
+      "path": "/contact/",
+      "words": 7
+    },
+    {
+      "path": "/request-a-demo/",
+      "words": 8
+    },
+    {
+      "path": "/site-search/",
+      "words": 7
+    },
+    {
+      "path": "/privacy/",
+      "words": 8
+    },
+    {
+      "path": "/safety-reporting/",
+      "words": 15
+    },
+    {
+      "path": "/events/workflow-review-event/",
+      "words": 16
+    },
+    {
+      "path": "/webinars/workflow-review-webinar/",
+      "words": 20
+    },
+    {
+      "path": "/webinars/demo-webinars-partner-calendar/",
+      "words": 15
+    },
+    {
+      "path": "/events/demo-events-partner-calendar/",
+      "words": 10
+    },
+    {
+      "path": "/webinars/demo-webinars-version-control/",
+      "words": 16
+    },
+    {
+      "path": "/events/demo-events-version-control/",
+      "words": 12
+    },
+    {
+      "path": "/webinars/demo-webinars-review-ownership/",
+      "words": 16
+    },
+    {
+      "path": "/events/demo-events-review-ownership/",
+      "words": 13
+    },
+    {
+      "path": "/webinars/demo-webinars-product-dictionary/",
+      "words": 12
+    },
+    {
+      "path": "/events/demo-events-product-dictionary/",
+      "words": 11
+    },
+    {
+      "path": "/webinars/demo-webinars-quality-sampling/",
+      "words": 14
+    },
+    {
+      "path": "/events/demo-events-quality-sampling/",
+      "words": 10
+    },
+    {
+      "path": "/webinars/demo-webinars-exchange-receipts/",
+      "words": 14
+    },
+    {
+      "path": "/events/demo-events-exchange-receipts/",
+      "words": 11
+    },
+    {
+      "path": "/webinars/demo-webinars-device-history/",
+      "words": 16
+    },
+    {
+      "path": "/events/demo-events-device-history/",
+      "words": 12
+    },
+    {
+      "path": "/webinars/demo-webinars-signal-context/",
+      "words": 14
+    },
+    {
+      "path": "/events/demo-events-signal-context/",
+      "words": 13
+    },
+    {
+      "path": "/webinars/demo-webinars-report-cutoff/",
+      "words": 17
+    },
+    {
+      "path": "/events/demo-events-report-cutoff/",
+      "words": 13
+    },
+    {
+      "path": "/webinars/demo-webinars-duplicate-review/",
+      "words": 14
+    },
+    {
+      "path": "/events/demo-events-duplicate-review/",
+      "words": 16
+    },
+    {
+      "path": "/insights/test-blog/",
+      "words": 16
+    },
+    {
+      "path": "/insights/demo-insights-duplicate-review/",
+      "words": 14
+    },
+    {
+      "path": "/news/demo-news-duplicate-review/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-duplicate-review/",
+      "words": 14
+    },
+    {
+      "path": "/publications/demo-publications-duplicate-review/",
+      "words": 16
+    },
+    {
+      "path": "/podcasts/demo-podcasts-duplicate-review/",
+      "words": 16
+    },
+    {
+      "path": "/insights/demo-insights-report-cutoff/",
+      "words": 17
+    },
+    {
+      "path": "/news/demo-news-report-cutoff/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-report-cutoff/",
+      "words": 17
+    },
+    {
+      "path": "/publications/demo-publications-report-cutoff/",
+      "words": 13
+    },
+    {
+      "path": "/podcasts/demo-podcasts-report-cutoff/",
+      "words": 13
+    },
+    {
+      "path": "/insights/demo-insights-signal-context/",
+      "words": 14
+    },
+    {
+      "path": "/news/demo-news-signal-context/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-signal-context/",
+      "words": 14
+    },
+    {
+      "path": "/publications/demo-publications-signal-context/",
+      "words": 13
+    },
+    {
+      "path": "/podcasts/demo-podcasts-signal-context/",
+      "words": 13
+    },
+    {
+      "path": "/insights/demo-insights-device-history/",
+      "words": 16
+    },
+    {
+      "path": "/news/demo-news-device-history/",
+      "words": 14
+    },
+    {
+      "path": "/case-studies/demo-case-studies-device-history/",
+      "words": 16
+    },
+    {
+      "path": "/publications/demo-publications-device-history/",
+      "words": 12
+    },
+    {
+      "path": "/podcasts/demo-podcasts-device-history/",
+      "words": 12
+    },
+    {
+      "path": "/insights/demo-insights-exchange-receipts/",
+      "words": 14
+    },
+    {
+      "path": "/news/demo-news-exchange-receipts/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-exchange-receipts/",
+      "words": 14
+    },
+    {
+      "path": "/publications/demo-publications-exchange-receipts/",
+      "words": 11
+    },
+    {
+      "path": "/podcasts/demo-podcasts-exchange-receipts/",
+      "words": 11
+    },
+    {
+      "path": "/insights/demo-insights-quality-sampling/",
+      "words": 14
+    },
+    {
+      "path": "/news/demo-news-quality-sampling/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-quality-sampling/",
+      "words": 14
+    },
+    {
+      "path": "/publications/demo-publications-quality-sampling/",
+      "words": 10
+    },
+    {
+      "path": "/podcasts/demo-podcasts-quality-sampling/",
+      "words": 10
+    },
+    {
+      "path": "/insights/demo-insights-product-dictionary/",
+      "words": 12
+    },
+    {
+      "path": "/news/demo-news-product-dictionary/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-product-dictionary/",
+      "words": 12
+    },
+    {
+      "path": "/publications/demo-publications-product-dictionary/",
+      "words": 11
+    },
+    {
+      "path": "/podcasts/demo-podcasts-product-dictionary/",
+      "words": 11
+    },
+    {
+      "path": "/insights/demo-insights-review-ownership/",
+      "words": 16
+    },
+    {
+      "path": "/news/demo-news-review-ownership/",
+      "words": 12
+    },
+    {
+      "path": "/case-studies/demo-case-studies-review-ownership/",
+      "words": 16
+    },
+    {
+      "path": "/publications/demo-publications-review-ownership/",
+      "words": 13
+    },
+    {
+      "path": "/podcasts/demo-podcasts-review-ownership/",
+      "words": 13
+    },
+    {
+      "path": "/insights/demo-insights-version-control/",
+      "words": 16
+    },
+    {
+      "path": "/news/demo-news-version-control/",
+      "words": 12
+    },
+    {
+      "path": "/case-studies/demo-case-studies-version-control/",
+      "words": 16
+    },
+    {
+      "path": "/publications/demo-publications-version-control/",
+      "words": 12
+    },
+    {
+      "path": "/podcasts/demo-podcasts-version-control/",
+      "words": 12
+    },
+    {
+      "path": "/insights/demo-insights-partner-calendar/",
+      "words": 15
+    },
+    {
+      "path": "/news/demo-news-partner-calendar/",
+      "words": 13
+    },
+    {
+      "path": "/case-studies/demo-case-studies-partner-calendar/",
+      "words": 15
+    },
+    {
+      "path": "/publications/demo-publications-partner-calendar/",
+      "words": 10
+    },
+    {
+      "path": "/podcasts/demo-podcasts-partner-calendar/",
+      "words": 10
+    },
+    {
+      "path": "/webinars/signal-review-walkthrough/",
+      "words": 12
+    },
+    {
+      "path": "/insights/reporting-workflow-notes/",
+      "words": 10
+    },
+    {
+      "path": "/case-studies/connected-case-review/",
+      "words": 24
+    },
+    {
+      "path": "/podcasts/reporting-conversation/",
+      "words": 16
+    },
+    {
+      "path": "/events/workflow-review-session/",
+      "words": 19
+    },
+    {
+      "path": "/publications/safety-workflow-reference/",
+      "words": 15
+    },
+    {
+      "path": "/news/development-site-update/",
+      "words": 15
+    }
+  ],
+  "metadata": [
+    {
+      "path": "/",
+      "title": "RxLogix | You discover medicines. We power drug safety.",
+      "description": "Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/",
+      "title": "Platform | RxLogix",
+      "description": "Platform · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/",
+      "title": "RxLogix | 医薬品の発見を、私たちは安全性の面から支えます。",
+      "description": "一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/",
+      "title": "プラットフォーム | RxLogix",
+      "description": "プラットフォーム · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/architecture/",
+      "title": "Architecture | RxLogix",
+      "description": "Architecture · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/architecture/",
+      "title": "構成 | RxLogix",
+      "description": "構成 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-case-management/",
+      "title": "PV Case Management | RxLogix",
+      "description": "Move safety cases from initial receipt through follow-up and review in one workflow.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-case-management/",
+      "title": "PV Case Management | RxLogix",
+      "description": "初回受領から追加調査、レビューまで、安全性症例を一つのワークフローで管理します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-triage/",
+      "title": "PV Triage | RxLogix",
+      "description": "Prioritize incoming safety reports and make the next action clear to the intake team.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-triage/",
+      "title": "PV Triage | RxLogix",
+      "description": "受信した安全性報告に優先順位を付け、次の対応を明確にします。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-gateway/",
+      "title": "PV Gateway | RxLogix",
+      "description": "Track electronic safety data exchanges from sender to acknowledgement.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-gateway/",
+      "title": "PV Gateway | RxLogix",
+      "description": "電子的な安全性データ交換を送信から受領確認まで追跡します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-portal/",
+      "title": "PV Portal | RxLogix",
+      "description": "Collect missing case information through a focused follow-up request.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-portal/",
+      "title": "PV Portal | RxLogix",
+      "description": "追加調査の依頼を通じて不足情報を収集します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-reports/",
+      "title": "PV Reports | RxLogix",
+      "description": "Prepare periodic safety summaries and answer focused reporting questions from the same data.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-reports/",
+      "title": "PV Reports | RxLogix",
+      "description": "同じデータから定期安全性サマリーを作成し、個別の報告事項を確認します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-central/",
+      "title": "PV Central | RxLogix",
+      "description": "See pending work and identify operational tasks that need attention.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-central/",
+      "title": "PV Central | RxLogix",
+      "description": "保留中の作業を把握し、対応が必要な業務を特定します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-quality/",
+      "title": "PV Quality | RxLogix",
+      "description": "Trace quality findings through ownership, corrective action and resolution.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-quality/",
+      "title": "PV Quality | RxLogix",
+      "description": "品質上の指摘を担当者、是正措置、解決まで追跡します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-publisher/",
+      "title": "PV Publisher | RxLogix",
+      "description": "Connect source tables to authored report sections and final outputs.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-publisher/",
+      "title": "PV Publisher | RxLogix",
+      "description": "元の表を報告書のセクションと最終出力につなげます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-agreements/",
+      "title": "PV Agreements | RxLogix",
+      "description": "Track partner obligations, responsible roles and due dates in one place.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-agreements/",
+      "title": "PV Agreements | RxLogix",
+      "description": "パートナーとの義務、担当者、期限を一元管理します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-signal/",
+      "title": "PV Signal | RxLogix",
+      "description": "Assess potential safety signals with supporting cases, a clear review workflow and a recorded decision.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-signal/",
+      "title": "PV Signal | RxLogix",
+      "description": "根拠となる症例を確認し、明確なレビュー手順と判断記録で安全性シグナルを評価します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-risk-manager/",
+      "title": "PV Risk Manager | RxLogix",
+      "description": "Connect a documented safety risk to mitigation and follow-up measures.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-risk-manager/",
+      "title": "PV Risk Manager | RxLogix",
+      "description": "記録した安全性リスクを軽減策と追跡指標につなげます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-analytics/",
+      "title": "PV Analytics | RxLogix",
+      "description": "Explore scientific comparisons with a consistent population, period and result.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-analytics/",
+      "title": "PV Analytics | RxLogix",
+      "description": "対象集団、期間、結果を揃えて科学的比較を検討します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-clinical/",
+      "title": "PV Clinical | RxLogix",
+      "description": "Review trial safety events in the context of the study group and review question.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-clinical/",
+      "title": "PV Clinical | RxLogix",
+      "description": "試験群と確認事項の文脈で安全性イベントをレビューします。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/platform/pv-datahub/",
+      "title": "PV DataHub | RxLogix",
+      "description": "Connect safety data sources to reporting and signal analysis workflows.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/platform/pv-datahub/",
+      "title": "PV DataHub | RxLogix",
+      "description": "安全性データソースを報告とシグナル分析のワークフローにつなげます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/",
+      "title": "Solutions | RxLogix",
+      "description": "Solutions · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/",
+      "title": "ソリューション | RxLogix",
+      "description": "ソリューション · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/human-health/",
+      "title": "Human Health | RxLogix",
+      "description": "Manage suspected adverse events and follow-up information.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/human-health/",
+      "title": "人の健康 | RxLogix",
+      "description": "疑われる有害事象と追加調査を管理します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/animal-health/",
+      "title": "Animal Health | RxLogix",
+      "description": "Review veterinary safety reports with species and reaction context.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/animal-health/",
+      "title": "動物の健康 | RxLogix",
+      "description": "動物種と反応の情報を含む獣医安全性報告を確認します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/medical-devices/",
+      "title": "Medical Devices | RxLogix",
+      "description": "Prioritize device incident reports for review.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/medical-devices/",
+      "title": "医療機器 | RxLogix",
+      "description": "機器のインシデント報告を優先順位に沿って確認します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/cosmetovigilance/",
+      "title": "Cosmetovigilance | RxLogix",
+      "description": "Assess reports of suspected cosmetic reactions.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/cosmetovigilance/",
+      "title": "化粧品安全性監視 | RxLogix",
+      "description": "化粧品による反応が疑われる報告を評価します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/product-safety-complaints/",
+      "title": "Product Safety &amp; Complaints | RxLogix",
+      "description": "Connect quality complaints with associated safety concerns.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/product-safety-complaints/",
+      "title": "製品安全性・苦情 | RxLogix",
+      "description": "品質苦情と関連する安全性の懸念を結び付けます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/medical-affairs/",
+      "title": "Medical Affairs | RxLogix",
+      "description": "Explore evidence behind scientific questions.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/medical-affairs/",
+      "title": "メディカルアフェアーズ | RxLogix",
+      "description": "科学的な問いを支える根拠を調べます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/medical-inquiries/",
+      "title": "Medical Inquiries | RxLogix",
+      "description": "Collect information requests and identify safety follow-up.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/medical-inquiries/",
+      "title": "医学的問い合わせ | RxLogix",
+      "description": "情報要求を収集し、安全性の追加調査を特定します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/solutions/medication-errors/",
+      "title": "Medication Errors | RxLogix",
+      "description": "Summarize reported dosing errors for review.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/solutions/medication-errors/",
+      "title": "投薬エラー | RxLogix",
+      "description": "報告された投薬エラーを要約して確認します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/pvone-ai/",
+      "title": "PVOne.AI | RxLogix",
+      "description": "PVOne.AI · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/pvone-ai/",
+      "title": "PVOne.AI | RxLogix",
+      "description": "PVOne.AI · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/pvone-ai/agents/",
+      "title": "AI agents | RxLogix",
+      "description": "AI agents · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/pvone-ai/agents/",
+      "title": "AIエージェント | RxLogix",
+      "description": "AIエージェント · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/pvone-ai/governance/",
+      "title": "Decision history | RxLogix",
+      "description": "Decision history · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/pvone-ai/governance/",
+      "title": "判断履歴 | RxLogix",
+      "description": "判断履歴 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/why-rxlogix/",
+      "title": "Why RxLogix | RxLogix",
+      "description": "Why RxLogix · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/why-rxlogix/",
+      "title": "RxLogixについて | RxLogix",
+      "description": "RxLogixについて · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/build-vs-buy/",
+      "title": "Build vs. Buy | RxLogix",
+      "description": "Build vs. Buy · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/build-vs-buy/",
+      "title": "構築と導入の比較 | RxLogix",
+      "description": "構築と導入の比較 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ownership-costs/",
+      "title": "Ownership Costs | RxLogix",
+      "description": "Ownership Costs · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/ownership-costs/",
+      "title": "保有コスト | RxLogix",
+      "description": "保有コスト · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/roi/",
+      "title": "ROI | RxLogix",
+      "description": "ROI · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/roi/",
+      "title": "投資収益率 | RxLogix",
+      "description": "投資収益率 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/regulatory-adoption/",
+      "title": "Regulatory Adoption | RxLogix",
+      "description": "Regulatory Adoption · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/regulatory-adoption/",
+      "title": "規制当局の導入事例 | RxLogix",
+      "description": "規制当局の導入事例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/innovation/",
+      "title": "Innovation | RxLogix",
+      "description": "Innovation · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/innovation/",
+      "title": "イノベーション | RxLogix",
+      "description": "イノベーション · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/trust/",
+      "title": "Trust Center | RxLogix",
+      "description": "Trust Center · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/trust/",
+      "title": "トラストセンター | RxLogix",
+      "description": "トラストセンター · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/interact/",
+      "title": "Interact | RxLogix",
+      "description": "Interact · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/interact/",
+      "title": "コンテンツ | RxLogix",
+      "description": "コンテンツ · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/",
+      "title": "Case Studies | RxLogix",
+      "description": "Case Studies · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/",
+      "title": "事例 | RxLogix",
+      "description": "事例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/",
+      "title": "Webinars | RxLogix",
+      "description": "Webinars · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/",
+      "title": "ウェビナー | RxLogix",
+      "description": "ウェビナー · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/",
+      "title": "Podcasts | RxLogix",
+      "description": "Podcasts · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/",
+      "title": "ポッドキャスト | RxLogix",
+      "description": "ポッドキャスト · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/",
+      "title": "Events | RxLogix",
+      "description": "Events · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/",
+      "title": "イベント | RxLogix",
+      "description": "イベント · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/",
+      "title": "Publications | RxLogix",
+      "description": "Publications · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/",
+      "title": "刊行物 | RxLogix",
+      "description": "刊行物 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/",
+      "title": "Insights | RxLogix",
+      "description": "Insights · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/",
+      "title": "インサイト | RxLogix",
+      "description": "インサイト · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/",
+      "title": "News | RxLogix",
+      "description": "News · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/",
+      "title": "ニュース | RxLogix",
+      "description": "ニュース · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/company/",
+      "title": "Company | RxLogix",
+      "description": "Company · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/company/",
+      "title": "企業情報 | RxLogix",
+      "description": "企業情報 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/leadership/",
+      "title": "Leadership | RxLogix",
+      "description": "Leadership · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/leadership/",
+      "title": "リーダーシップ | RxLogix",
+      "description": "リーダーシップ · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/",
+      "title": "Locations | RxLogix",
+      "description": "Locations · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/",
+      "title": "拠点 | RxLogix",
+      "description": "拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/",
+      "title": "Careers | RxLogix",
+      "description": "Careers · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/",
+      "title": "採用情報 | RxLogix",
+      "description": "採用情報 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/partners/",
+      "title": "Partners | RxLogix",
+      "description": "Partners · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/partners/",
+      "title": "パートナー | RxLogix",
+      "description": "パートナー · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact | RxLogix",
+      "description": "Contact · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/contact/",
+      "title": "お問い合わせ | RxLogix",
+      "description": "お問い合わせ · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/request-a-demo/",
+      "title": "Request a Demo | RxLogix",
+      "description": "Request a Demo · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/request-a-demo/",
+      "title": "デモを依頼 | RxLogix",
+      "description": "デモを依頼 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/site-search/",
+      "title": "site search | RxLogix",
+      "description": "site search · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/site-search/",
+      "title": "site search | RxLogix",
+      "description": "site search · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/privacy/",
+      "title": "Privacy | RxLogix",
+      "description": "Privacy · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/privacy/",
+      "title": "プライバシー | RxLogix",
+      "description": "プライバシー · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/safety-reporting/",
+      "title": "Safety reporting | RxLogix",
+      "description": "Safety reporting · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/safety-reporting/",
+      "title": "安全性報告 | RxLogix",
+      "description": "安全性報告 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/workflow-review-event/",
+      "title": "From intake to handoff in one afternoon | RxLogix",
+      "description": "Compare the intake notes and the review log, then decide who should resolve each outstanding question.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/workflow-review-event/",
+      "title": "受付から引継ぎまでの半日研修 | RxLogix",
+      "description": "受付メモと確認記録を比較し、未解決の質問を担当者に割り当てます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/workflow-review-webinar/",
+      "title": "Workflow review session | RxLogix",
+      "description": "Watch a reviewer document the reason for requesting a missing date and trace the response back to the original case.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/workflow-review-webinar/",
+      "title": "業務レビューセッション | RxLogix",
+      "description": "日付の追加確認を依頼し、回答を元の症例に関連付ける手順を実演します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-partner-calendar/",
+      "title": "Live review: Partner calendars | RxLogix",
+      "description": "The partner office is closed on a day when the local team expects a response.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-partner-calendar/",
+      "title": "提携先カレンダーのオンライン実演 | RxLogix",
+      "description": "現地チームが回答を待つ日は提携先の休業日です。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-partner-calendar/",
+      "title": "Paris workshop: Partner calendars | RxLogix",
+      "description": "Which pending tasks depend on a single person being available?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-partner-calendar/",
+      "title": "パリで学ぶ提携先カレンダー | RxLogix",
+      "description": "一人の担当者に依存する作業はどれですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-version-control/",
+      "title": "Live review: Document publishing | RxLogix",
+      "description": "A revised appendix was copied into a report after the main tables had been signed off.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-version-control/",
+      "title": "文書発行のオンライン実演 | RxLogix",
+      "description": "主要な表の確認後に付録が差し替えられました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-version-control/",
+      "title": "Milan workshop: Document publishing | RxLogix",
+      "description": "Where would you find the evidence that the final attachment was reviewed?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-version-control/",
+      "title": "ミラノで学ぶ文書発行 | RxLogix",
+      "description": "最終添付資料の確認記録はどこにありますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-review-ownership/",
+      "title": "Live review: Review queues | RxLogix",
+      "description": "A returned record stayed in a shared queue because two teams assumed the other owned it.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-review-ownership/",
+      "title": "確認待ちリストのオンライン実演 | RxLogix",
+      "description": "二つのチームが互いに相手の担当と考え、差戻し案件が滞留しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-review-ownership/",
+      "title": "Manchester workshop: Review queues | RxLogix",
+      "description": "Can a colleague tell what must happen next without opening an email thread?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-review-ownership/",
+      "title": "マンチェスターで学ぶ確認待ちリスト | RxLogix",
+      "description": "メールを開かずに次の作業が分かりますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-product-dictionary/",
+      "title": "Live review: Product mapping | RxLogix",
+      "description": "One cosmetic product appears under three local names and two packaging sizes.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-product-dictionary/",
+      "title": "製品名の対応付けのオンライン実演 | RxLogix",
+      "description": "一つの化粧品に三つの地域名と二つの容量があります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-product-dictionary/",
+      "title": "Singapore workshop: Product mapping | RxLogix",
+      "description": "Which local naming differences affect how your team searches the catalog?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-product-dictionary/",
+      "title": "シンガポールで学ぶ製品名の対応付け | RxLogix",
+      "description": "検索に影響する地域名の違いは何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-quality-sampling/",
+      "title": "Live review: Quality sampling | RxLogix",
+      "description": "A random sample contained only routine records and missed the newly introduced species field.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-quality-sampling/",
+      "title": "品質サンプリングのオンライン実演 | RxLogix",
+      "description": "無作為抽出では新しい動物種の項目を確認できませんでした。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-quality-sampling/",
+      "title": "Dublin workshop: Quality sampling | RxLogix",
+      "description": "Which rare record type should appear in every test cycle?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-quality-sampling/",
+      "title": "ダブリンで学ぶ品質サンプリング | RxLogix",
+      "description": "毎回確認すべき例外は何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-exchange-receipts/",
+      "title": "Live review: Exchange monitoring | RxLogix",
+      "description": "The outbound log shows a successful transfer, but the partner has no corresponding receipt.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-exchange-receipts/",
+      "title": "送受信の確認のオンライン実演 | RxLogix",
+      "description": "送信側の記録は成功ですが、提携先の受領記録が見つかりません。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-exchange-receipts/",
+      "title": "Toronto workshop: Exchange monitoring | RxLogix",
+      "description": "Who checks for acknowledgments after the sending team finishes its shift?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-exchange-receipts/",
+      "title": "トロントで学ぶ送受信の確認 | RxLogix",
+      "description": "交代後の受領確認は誰が担当しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-device-history/",
+      "title": "Live review: Device service history | RxLogix",
+      "description": "A complaint references a repair ticket, but the service desk uses a different serial number format.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-device-history/",
+      "title": "機器の修理履歴のオンライン実演 | RxLogix",
+      "description": "苦情と修理記録で製造番号の表記が異なります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-device-history/",
+      "title": "Pune workshop: Device service history | RxLogix",
+      "description": "How would a reviewer recover the exact number printed on the device?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-device-history/",
+      "title": "プネで学ぶ機器の修理履歴 | RxLogix",
+      "description": "機器に印字された番号を復元できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-signal-context/",
+      "title": "Live review: Signal monitoring | RxLogix",
+      "description": "A regional import doubled the number of records visible in the review queue overnight.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-signal-context/",
+      "title": "シグナル監視のオンライン実演 | RxLogix",
+      "description": "地域データの取込みにより、一晩で確認待ちの件数が倍増しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-signal-context/",
+      "title": "Berlin workshop: Signal monitoring | RxLogix",
+      "description": "Which trend would remain if the late batch were plotted by event date?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-signal-context/",
+      "title": "ベルリンで学ぶシグナル監視 | RxLogix",
+      "description": "発生日で集計するとどのような傾向が残りますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-report-cutoff/",
+      "title": "Live review: Periodic reporting | RxLogix",
+      "description": "A follow-up arrived after the data extract but before the review meeting. Two teams brought different counts.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-report-cutoff/",
+      "title": "定期報告のオンライン実演 | RxLogix",
+      "description": "データ抽出後、会議前に追加報告が届き、担当者間で件数が異なりました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-report-cutoff/",
+      "title": "Osaka workshop: Periodic reporting | RxLogix",
+      "description": "Could a colleague rebuild the numbers from the files attached to your report?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-report-cutoff/",
+      "title": "大阪で学ぶ定期報告 | RxLogix",
+      "description": "添付資料から同じ数値を再現できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/demo-webinars-duplicate-review/",
+      "title": "Live review: Case matching | RxLogix",
+      "description": "A partner file and a call log describe the same event under different identifiers.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/demo-webinars-duplicate-review/",
+      "title": "症例照合のオンライン実演 | RxLogix",
+      "description": "提携先のファイルと通話記録に同じ事象が異なる番号で記載されています。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/demo-events-duplicate-review/",
+      "title": "Princeton workshop: Case matching | RxLogix",
+      "description": "A matching date alone is weak evidence. What else would you check before combining two records?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/demo-events-duplicate-review/",
+      "title": "プリンストンで学ぶ症例照合 | RxLogix",
+      "description": "日付以外に何を確認しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/test-blog/",
+      "title": "test blog | RxLogix",
+      "description": "Mailpit listens by default on port 8025 for the web UI, and port 1025 for SMTP.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/test-blog/",
+      "title": "テストブログ | RxLogix",
+      "description": "Mailpit は Web インターフェイスのポート 8025 にデフォルトでリストされ、SMTP のポート 1025 にリストされます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-duplicate-review/",
+      "title": "When two reports describe one case | RxLogix",
+      "description": "A partner file and a call log describe the same event under different identifiers.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-duplicate-review/",
+      "title": "同じ症例に関する二つの報告 | RxLogix",
+      "description": "提携先のファイルと通話記録に同じ事象が異なる番号で記載されています。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-duplicate-review/",
+      "title": "PV Case Management update: Linked source view | RxLogix",
+      "description": "The training workspace now includes a linked source view exercise for case matching.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-duplicate-review/",
+      "title": "PV Case Management の更新情報：原資料の関連表示 | RxLogix",
+      "description": "症例照合の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-duplicate-review/",
+      "title": "Juniper team: Case matching | RxLogix",
+      "description": "A partner file and a call log describe the same event under different identifiers.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-duplicate-review/",
+      "title": "症例照合の改善事例 | RxLogix",
+      "description": "提携先のファイルと通話記録に同じ事象が異なる番号で記載されています。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-duplicate-review/",
+      "title": "Case matching field guide | RxLogix",
+      "description": "A matching date alone is weak evidence. What else would you check before combining two records?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-duplicate-review/",
+      "title": "症例照合の確認手順 | RxLogix",
+      "description": "日付以外に何を確認しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-duplicate-review/",
+      "title": "In conversation with Kenji Mori on case matching | RxLogix",
+      "description": "A matching date alone is weak evidence. What else would you check before combining two records?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-duplicate-review/",
+      "title": "症例照合を語る：森健二 | RxLogix",
+      "description": "日付以外に何を確認しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-report-cutoff/",
+      "title": "Why a reporting cutoff changes the totals | RxLogix",
+      "description": "A follow-up arrived after the data extract but before the review meeting. Two teams brought different counts.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-report-cutoff/",
+      "title": "集計の締切が報告件数に与える影響 | RxLogix",
+      "description": "データ抽出後、会議前に追加報告が届き、担当者間で件数が異なりました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-report-cutoff/",
+      "title": "PV Reports update: Cutoff timestamp export | RxLogix",
+      "description": "The training workspace now includes a cutoff timestamp export exercise for periodic reporting.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-report-cutoff/",
+      "title": "PV Reports の更新情報：締切日時の出力 | RxLogix",
+      "description": "定期報告の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-report-cutoff/",
+      "title": "Fieldstone team: Periodic reporting | RxLogix",
+      "description": "A follow-up arrived after the data extract but before the review meeting. Two teams brought different counts.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-report-cutoff/",
+      "title": "定期報告の改善事例 | RxLogix",
+      "description": "データ抽出後、会議前に追加報告が届き、担当者間で件数が異なりました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-report-cutoff/",
+      "title": "Periodic reporting field guide | RxLogix",
+      "description": "Could a colleague rebuild the numbers from the files attached to your report?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-report-cutoff/",
+      "title": "定期報告の確認手順 | RxLogix",
+      "description": "添付資料から同じ数値を再現できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-report-cutoff/",
+      "title": "In conversation with Elena Fischer on periodic reporting | RxLogix",
+      "description": "Could a colleague rebuild the numbers from the files attached to your report?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-report-cutoff/",
+      "title": "定期報告を語る：エレナ・フィッシャー | RxLogix",
+      "description": "添付資料から同じ数値を再現できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-signal-context/",
+      "title": "Reading a sudden change in alert volume | RxLogix",
+      "description": "A regional import doubled the number of records visible in the review queue overnight.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-signal-context/",
+      "title": "アラート件数の急な変化を読む | RxLogix",
+      "description": "地域データの取込みにより、一晩で確認待ちの件数が倍増しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-signal-context/",
+      "title": "PV Signal update: Regional trend filter | RxLogix",
+      "description": "The training workspace now includes a regional trend filter exercise for signal monitoring.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-signal-context/",
+      "title": "PV Signal の更新情報：地域別推移フィルター | RxLogix",
+      "description": "シグナル監視の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-signal-context/",
+      "title": "Northwind team: Signal monitoring | RxLogix",
+      "description": "A regional import doubled the number of records visible in the review queue overnight.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-signal-context/",
+      "title": "シグナル監視の改善事例 | RxLogix",
+      "description": "地域データの取込みにより、一晩で確認待ちの件数が倍増しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-signal-context/",
+      "title": "Signal monitoring field guide | RxLogix",
+      "description": "Which trend would remain if the late batch were plotted by event date?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-signal-context/",
+      "title": "シグナル監視の確認手順 | RxLogix",
+      "description": "発生日で集計するとどのような傾向が残りますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-signal-context/",
+      "title": "In conversation with Ravi Mehta on signal monitoring | RxLogix",
+      "description": "Which trend would remain if the late batch were plotted by event date?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-signal-context/",
+      "title": "シグナル監視を語る：ラビ・メータ | RxLogix",
+      "description": "発生日で集計するとどのような傾向が残りますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-device-history/",
+      "title": "Tracing device complaints across service tickets | RxLogix",
+      "description": "A complaint references a repair ticket, but the service desk uses a different serial number format.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-device-history/",
+      "title": "修理履歴から機器の苦情を追跡する | RxLogix",
+      "description": "苦情と修理記録で製造番号の表記が異なります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-device-history/",
+      "title": "PV Triage update: Service ticket lookup | RxLogix",
+      "description": "The training workspace now includes a service ticket lookup exercise for device service history.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-device-history/",
+      "title": "PV Triage の更新情報：修理記録検索 | RxLogix",
+      "description": "機器の修理履歴の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-device-history/",
+      "title": "Brookmere team: Device service history | RxLogix",
+      "description": "A complaint references a repair ticket, but the service desk uses a different serial number format.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-device-history/",
+      "title": "機器の修理履歴の改善事例 | RxLogix",
+      "description": "苦情と修理記録で製造番号の表記が異なります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-device-history/",
+      "title": "Device service history field guide | RxLogix",
+      "description": "How would a reviewer recover the exact number printed on the device?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-device-history/",
+      "title": "機器の修理履歴の確認手順 | RxLogix",
+      "description": "機器に印字された番号を復元できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-device-history/",
+      "title": "In conversation with Olivia Chen on device service history | RxLogix",
+      "description": "How would a reviewer recover the exact number printed on the device?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-device-history/",
+      "title": "機器の修理履歴を語る：オリビア・チェン | RxLogix",
+      "description": "機器に印字された番号を復元できますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-exchange-receipts/",
+      "title": "A sent message is only half the exchange | RxLogix",
+      "description": "The outbound log shows a successful transfer, but the partner has no corresponding receipt.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-exchange-receipts/",
+      "title": "送信後の受領確認を追跡する | RxLogix",
+      "description": "送信側の記録は成功ですが、提携先の受領記録が見つかりません。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-exchange-receipts/",
+      "title": "PV Gateway update: Receipt status dashboard | RxLogix",
+      "description": "The training workspace now includes a receipt status dashboard exercise for exchange monitoring.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-exchange-receipts/",
+      "title": "PV Gateway の更新情報：受領状況の一覧 | RxLogix",
+      "description": "送受信の確認の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-exchange-receipts/",
+      "title": "Seabright team: Exchange monitoring | RxLogix",
+      "description": "The outbound log shows a successful transfer, but the partner has no corresponding receipt.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-exchange-receipts/",
+      "title": "送受信の確認の改善事例 | RxLogix",
+      "description": "送信側の記録は成功ですが、提携先の受領記録が見つかりません。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-exchange-receipts/",
+      "title": "Exchange monitoring field guide | RxLogix",
+      "description": "Who checks for acknowledgments after the sending team finishes its shift?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-exchange-receipts/",
+      "title": "送受信の確認の確認手順 | RxLogix",
+      "description": "交代後の受領確認は誰が担当しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-exchange-receipts/",
+      "title": "In conversation with Nora Walsh on exchange monitoring | RxLogix",
+      "description": "Who checks for acknowledgments after the sending team finishes its shift?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-exchange-receipts/",
+      "title": "送受信の確認を語る：ノラ・ウォルシュ | RxLogix",
+      "description": "交代後の受領確認は誰が担当しますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-quality-sampling/",
+      "title": "Choosing a useful quality review sample | RxLogix",
+      "description": "A random sample contained only routine records and missed the newly introduced species field.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-quality-sampling/",
+      "title": "品質確認に適したサンプルの選び方 | RxLogix",
+      "description": "無作為抽出では新しい動物種の項目を確認できませんでした。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-quality-sampling/",
+      "title": "PV Quality update: Sampling rule history | RxLogix",
+      "description": "The training workspace now includes a sampling rule history exercise for quality sampling.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-quality-sampling/",
+      "title": "PV Quality の更新情報：抽出条件の履歴 | RxLogix",
+      "description": "品質サンプリングの研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-quality-sampling/",
+      "title": "Willowbank team: Quality sampling | RxLogix",
+      "description": "A random sample contained only routine records and missed the newly introduced species field.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-quality-sampling/",
+      "title": "品質サンプリングの改善事例 | RxLogix",
+      "description": "無作為抽出では新しい動物種の項目を確認できませんでした。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-quality-sampling/",
+      "title": "Quality sampling field guide | RxLogix",
+      "description": "Which rare record type should appear in every test cycle?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-quality-sampling/",
+      "title": "品質サンプリングの確認手順 | RxLogix",
+      "description": "毎回確認すべき例外は何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-quality-sampling/",
+      "title": "In conversation with Daniel Kim on quality sampling | RxLogix",
+      "description": "Which rare record type should appear in every test cycle?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-quality-sampling/",
+      "title": "品質サンプリングを語る：ダニエル・キム | RxLogix",
+      "description": "毎回確認すべき例外は何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-product-dictionary/",
+      "title": "Keeping product names consistent across markets | RxLogix",
+      "description": "One cosmetic product appears under three local names and two packaging sizes.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-product-dictionary/",
+      "title": "市場ごとの製品名の違いを整理する | RxLogix",
+      "description": "一つの化粧品に三つの地域名と二つの容量があります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-product-dictionary/",
+      "title": "PV DataHub update: Local label search | RxLogix",
+      "description": "The training workspace now includes a local label search exercise for product mapping.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-product-dictionary/",
+      "title": "PV DataHub の更新情報：現地製品名検索 | RxLogix",
+      "description": "製品名の対応付けの研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-product-dictionary/",
+      "title": "Clearwater team: Product mapping | RxLogix",
+      "description": "One cosmetic product appears under three local names and two packaging sizes.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-product-dictionary/",
+      "title": "製品名の対応付けの改善事例 | RxLogix",
+      "description": "一つの化粧品に三つの地域名と二つの容量があります。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-product-dictionary/",
+      "title": "Product mapping field guide | RxLogix",
+      "description": "Which local naming differences affect how your team searches the catalog?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-product-dictionary/",
+      "title": "製品名の対応付けの確認手順 | RxLogix",
+      "description": "検索に影響する地域名の違いは何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-product-dictionary/",
+      "title": "In conversation with Amelia Brooks on product mapping | RxLogix",
+      "description": "Which local naming differences affect how your team searches the catalog?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-product-dictionary/",
+      "title": "製品名の対応付けを語る：アメリア・ブルックス | RxLogix",
+      "description": "検索に影響する地域名の違いは何ですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-review-ownership/",
+      "title": "Making the next reviewer visible | RxLogix",
+      "description": "A returned record stayed in a shared queue because two teams assumed the other owned it.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-review-ownership/",
+      "title": "次の確認担当者を明確にする | RxLogix",
+      "description": "二つのチームが互いに相手の担当と考え、差戻し案件が滞留しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-review-ownership/",
+      "title": "PV Central update: Assignee filter | RxLogix",
+      "description": "The training workspace now includes a assignee filter exercise for review queues.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-review-ownership/",
+      "title": "PV Central の更新情報：担当者フィルター | RxLogix",
+      "description": "確認待ちリストの研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-review-ownership/",
+      "title": "Maple Hill team: Review queues | RxLogix",
+      "description": "A returned record stayed in a shared queue because two teams assumed the other owned it.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-review-ownership/",
+      "title": "確認待ちリストの改善事例 | RxLogix",
+      "description": "二つのチームが互いに相手の担当と考え、差戻し案件が滞留しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-review-ownership/",
+      "title": "Review queues field guide | RxLogix",
+      "description": "Can a colleague tell what must happen next without opening an email thread?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-review-ownership/",
+      "title": "確認待ちリストの確認手順 | RxLogix",
+      "description": "メールを開かずに次の作業が分かりますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-review-ownership/",
+      "title": "In conversation with Sofia Rossi on review queues | RxLogix",
+      "description": "Can a colleague tell what must happen next without opening an email thread?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-review-ownership/",
+      "title": "確認待ちリストを語る：ソフィア・ロッシ | RxLogix",
+      "description": "メールを開かずに次の作業が分かりますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-version-control/",
+      "title": "What changed between two report drafts | RxLogix",
+      "description": "A revised appendix was copied into a report after the main tables had been signed off.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-version-control/",
+      "title": "報告書の版ごとの差分を確認する | RxLogix",
+      "description": "主要な表の確認後に付録が差し替えられました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-version-control/",
+      "title": "PV Publisher update: Appendix comparison | RxLogix",
+      "description": "The training workspace now includes a appendix comparison exercise for document publishing.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-version-control/",
+      "title": "PV Publisher の更新情報：付録比較 | RxLogix",
+      "description": "文書発行の研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-version-control/",
+      "title": "Oakridge team: Document publishing | RxLogix",
+      "description": "A revised appendix was copied into a report after the main tables had been signed off.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-version-control/",
+      "title": "文書発行の改善事例 | RxLogix",
+      "description": "主要な表の確認後に付録が差し替えられました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-version-control/",
+      "title": "Document publishing field guide | RxLogix",
+      "description": "Where would you find the evidence that the final attachment was reviewed?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-version-control/",
+      "title": "文書発行の確認手順 | RxLogix",
+      "description": "最終添付資料の確認記録はどこにありますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-version-control/",
+      "title": "In conversation with Lucas Martin on document publishing | RxLogix",
+      "description": "Where would you find the evidence that the final attachment was reviewed?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-version-control/",
+      "title": "文書発行を語る：ルカ・マルタン | RxLogix",
+      "description": "最終添付資料の確認記録はどこにありますか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/demo-insights-partner-calendar/",
+      "title": "Planning a handoff across holiday calendars | RxLogix",
+      "description": "The partner office is closed on a day when the local team expects a response.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/demo-insights-partner-calendar/",
+      "title": "休日の異なる提携先との引継ぎ | RxLogix",
+      "description": "現地チームが回答を待つ日は提携先の休業日です。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/demo-news-partner-calendar/",
+      "title": "PV Agreements update: Holiday calendar overlay | RxLogix",
+      "description": "The training workspace now includes a holiday calendar overlay exercise for partner calendars.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/demo-news-partner-calendar/",
+      "title": "PV Agreements の更新情報：休日の重ね合わせ | RxLogix",
+      "description": "提携先カレンダーの研修用環境に新しい操作例を追加しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-partner-calendar/",
+      "title": "Silver Creek team: Partner calendars | RxLogix",
+      "description": "The partner office is closed on a day when the local team expects a response.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/demo-case-studies-partner-calendar/",
+      "title": "提携先カレンダーの改善事例 | RxLogix",
+      "description": "現地チームが回答を待つ日は提携先の休業日です。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/demo-publications-partner-calendar/",
+      "title": "Partner calendars field guide | RxLogix",
+      "description": "Which pending tasks depend on a single person being available?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/demo-publications-partner-calendar/",
+      "title": "提携先カレンダーの確認手順 | RxLogix",
+      "description": "一人の担当者に依存する作業はどれですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-partner-calendar/",
+      "title": "In conversation with Maya Patel on partner calendars | RxLogix",
+      "description": "Which pending tasks depend on a single person being available?",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/demo-podcasts-partner-calendar/",
+      "title": "提携先カレンダーを語る：マヤ・パテル | RxLogix",
+      "description": "一人の担当者に依存する作業はどれですか。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/webinars/signal-review-walkthrough/",
+      "title": "Signal review walkthrough | RxLogix",
+      "description": "Follow a synthetic alert from supporting cases to a recorded review decision.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/webinars/signal-review-walkthrough/",
+      "title": "シグナルレビューの解説 | RxLogix",
+      "description": "架空のアラートについて、関連症例から判断の記録までを確認します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/insights/reporting-workflow-notes/",
+      "title": "From case data to a periodic report | RxLogix",
+      "description": "A practical look at the steps in a reporting workflow.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/insights/reporting-workflow-notes/",
+      "title": "症例データから定期報告書へ | RxLogix",
+      "description": "報告書作成ワークフローの手順をご紹介します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/case-studies/connected-case-review/",
+      "title": "How a missing event date became a traceable follow-up | RxLogix",
+      "description": "A review team received a follow-up without the event date. The case owner needed a way to connect the answer to the initial question.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/case-studies/connected-case-review/",
+      "title": "発生日の不明な症例を追跡する | RxLogix",
+      "description": "発生日が不明な追加報告について、担当者は回答と最初の質問を結び付ける必要がありました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/podcasts/reporting-conversation/",
+      "title": "The reporting desk: from draft to review | RxLogix",
+      "description": "Two reviewers discuss how periodic and focused reports use the same case history for different questions.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/podcasts/reporting-conversation/",
+      "title": "報告担当者の対話：草案から確認まで | RxLogix",
+      "description": "定期報告と個別の評価で、同じ症例履歴をどう活用するかを話し合います。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/events/workflow-review-session/",
+      "title": "Workshop recap: a second look at intake | RxLogix",
+      "description": "A second reviewer replayed the intake exercise using only the handoff record. Their questions shaped the next training session.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/events/workflow-review-session/",
+      "title": "研修報告：受付内容の再確認 | RxLogix",
+      "description": "引継ぎ記録だけを使って受付を再現し、確認事項を次回の研修に反映しました。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/publications/safety-workflow-reference/",
+      "title": "A desk guide to case intake, reporting and signals | RxLogix",
+      "description": "Use this one-page guide to identify the source, reviewer and decision recorded at each stage.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/publications/safety-workflow-reference/",
+      "title": "症例受付・報告・シグナルの実務ガイド | RxLogix",
+      "description": "各段階の情報源、確認者、判断内容を一枚の資料で確認できます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/news/development-site-update/",
+      "title": "Resource library adds filters for product and domain | RxLogix",
+      "description": "Select a module and business area together to find relevant articles, recordings and field guides.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/news/development-site-update/",
+      "title": "資料一覧に製品と領域の絞り込みを追加 | RxLogix",
+      "description": "製品と業務領域を組み合わせて、記事や録画、実務ガイドを検索できます。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/example-japan-office/",
+      "title": "Japan office | RxLogix",
+      "description": "Japan office · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/example-japan-office/",
+      "title": "日本拠点の例 | RxLogix",
+      "description": "日本拠点の例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/example-india-office/",
+      "title": "India office | RxLogix",
+      "description": "India office · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/example-india-office/",
+      "title": "インド拠点の例 | RxLogix",
+      "description": "インド拠点の例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-princeton/",
+      "title": "Princeton studio | RxLogix",
+      "description": "Princeton studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-princeton/",
+      "title": "プリンストン拠点 | RxLogix",
+      "description": "プリンストン拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-osaka/",
+      "title": "Osaka studio | RxLogix",
+      "description": "Osaka studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-osaka/",
+      "title": "大阪拠点 | RxLogix",
+      "description": "大阪拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-berlin/",
+      "title": "Berlin studio | RxLogix",
+      "description": "Berlin studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-berlin/",
+      "title": "ベルリン拠点 | RxLogix",
+      "description": "ベルリン拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-pune/",
+      "title": "Pune studio | RxLogix",
+      "description": "Pune studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-pune/",
+      "title": "プネ拠点 | RxLogix",
+      "description": "プネ拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-toronto/",
+      "title": "Toronto studio | RxLogix",
+      "description": "Toronto studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-toronto/",
+      "title": "トロント拠点 | RxLogix",
+      "description": "トロント拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-dublin/",
+      "title": "Dublin studio | RxLogix",
+      "description": "Dublin studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-dublin/",
+      "title": "ダブリン拠点 | RxLogix",
+      "description": "ダブリン拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-singapore/",
+      "title": "Singapore studio | RxLogix",
+      "description": "Singapore studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-singapore/",
+      "title": "シンガポール拠点 | RxLogix",
+      "description": "シンガポール拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-manchester/",
+      "title": "Manchester studio | RxLogix",
+      "description": "Manchester studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-manchester/",
+      "title": "マンチェスター拠点 | RxLogix",
+      "description": "マンチェスター拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-milan/",
+      "title": "Milan studio | RxLogix",
+      "description": "Milan studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-milan/",
+      "title": "ミラノ拠点 | RxLogix",
+      "description": "ミラノ拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/locations/studio-paris/",
+      "title": "Paris studio | RxLogix",
+      "description": "Paris studio · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/locations/studio-paris/",
+      "title": "パリ拠点 | RxLogix",
+      "description": "パリ拠点 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/partner-calendar-specialist/",
+      "title": "Partner Operations Manager | RxLogix",
+      "description": "Partner Operations Manager · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/partner-calendar-specialist/",
+      "title": "提携業務責任者 | RxLogix",
+      "description": "提携業務責任者 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/version-control-specialist/",
+      "title": "Technical Writer | RxLogix",
+      "description": "Technical Writer · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/version-control-specialist/",
+      "title": "技術文書担当 | RxLogix",
+      "description": "技術文書担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/review-ownership-specialist/",
+      "title": "Implementation Consultant | RxLogix",
+      "description": "Implementation Consultant · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/review-ownership-specialist/",
+      "title": "導入支援担当 | RxLogix",
+      "description": "導入支援担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/product-dictionary-specialist/",
+      "title": "Data Steward | RxLogix",
+      "description": "Data Steward · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/product-dictionary-specialist/",
+      "title": "データ管理担当 | RxLogix",
+      "description": "データ管理担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/quality-sampling-specialist/",
+      "title": "Quality Assurance Analyst | RxLogix",
+      "description": "Quality Assurance Analyst · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/quality-sampling-specialist/",
+      "title": "品質保証担当 | RxLogix",
+      "description": "品質保証担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/exchange-receipts-specialist/",
+      "title": "Integration Engineer | RxLogix",
+      "description": "Integration Engineer · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/exchange-receipts-specialist/",
+      "title": "連携エンジニア | RxLogix",
+      "description": "連携エンジニア · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/device-history-specialist/",
+      "title": "Technical Support Engineer | RxLogix",
+      "description": "Technical Support Engineer · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/device-history-specialist/",
+      "title": "技術サポート担当 | RxLogix",
+      "description": "技術サポート担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/signal-context-specialist/",
+      "title": "Signal Review Lead | RxLogix",
+      "description": "Signal Review Lead · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/signal-context-specialist/",
+      "title": "シグナル評価責任者 | RxLogix",
+      "description": "シグナル評価責任者 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/report-cutoff-specialist/",
+      "title": "Reporting Specialist | RxLogix",
+      "description": "Reporting Specialist · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/report-cutoff-specialist/",
+      "title": "報告業務担当 | RxLogix",
+      "description": "報告業務担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/duplicate-review-specialist/",
+      "title": "Safety Systems Analyst | RxLogix",
+      "description": "Safety Systems Analyst · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/duplicate-review-specialist/",
+      "title": "安全性システム分析担当 | RxLogix",
+      "description": "安全性システム分析担当 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/platform-reviewer/",
+      "title": "Platform reviewer | RxLogix",
+      "description": "Platform reviewer · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/platform-reviewer/",
+      "title": "プラットフォームレビュアーの例 | RxLogix",
+      "description": "プラットフォームレビュアーの例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/careers/workflow-editor/",
+      "title": "workflow editor | RxLogix",
+      "description": "workflow editor · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/ja/careers/workflow-editor/",
+      "title": "ワークフロー編集者の例 | RxLogix",
+      "description": "ワークフロー編集者の例 · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 1,
+      "alternate": true
+    },
+    {
+      "path": "/confirmation/",
+      "title": "confirmation | RxLogix",
+      "description": "confirmation · Manage safety cases, prepare reports and detect signals in one connected platform.",
+      "schemas": 0,
+      "alternate": true
+    },
+    {
+      "path": "/ja/confirmation/",
+      "title": "confirmation | RxLogix",
+      "description": "confirmation · 一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。",
+      "schemas": 0,
+      "alternate": true
+    }
+  ],
+  "linkCount": 320,
+  "extra": [
+    "/media/workflow-reference-en.html",
+    "/media/workflow-reference-ja.html"
+  ],
+  "errors": []
+}

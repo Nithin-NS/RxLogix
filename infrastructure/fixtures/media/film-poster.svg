@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#fff0e6"/>
+  <path d="M0 420h220l50-55 55 90 65-150 70 115h100l55-80 60 80h100l65-130 70 130h420" fill="none" stroke="#ed6228" stroke-width="8"/>
+  <text x="70" y="95" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#a8370b">RxLogix development example</text>
+  <text x="70" y="200" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" fill="#18232f">Drug safety workflows</text>
+</svg>

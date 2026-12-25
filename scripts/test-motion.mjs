@@ -1,0 +1,85 @@
+import {chromium} from '@playwright/test'
+import assert from 'node:assert/strict'
+const browser=await chromium.launch()
+try{
+ const page=await browser.newPage({baseURL:process.env.PLAYWRIGHT_BASE_URL||'http://127.0.0.1:3000',viewport:{width:1440,height:900}})
+ page.setDefaultTimeout(10000)
+ const go=async path=>{
+   const response=await page.goto(path)
+   assert.equal(response.status(),200)
+   await page.locator('html[data-hydrated=true]').waitFor()
+   await page.waitForTimeout(650)
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path)
+ }
+ for(const path of ['/','/careers/','/insights/','/ja/news/','/platform/pv-signal/']){
+   await go(path)
+   assert.equal(await page.locator('main h1').first().evaluate(e=>getComputedStyle(e).animationName),'rx-heading')
+   await page.mouse.move(600,510)
+   await page.evaluate(()=>{
+     window.samples=[]
+     const start=performance.now()
+     function sample(){window.samples.push(scrollY);if(performance.now()-start<550)requestAnimationFrame(sample)}
+     requestAnimationFrame(sample)
+   })
+   await page.mouse.wheel(0,480)
+   await page.waitForTimeout(640)
+   const positions=await page.evaluate(()=>[...new Set(window.samples)])
+   console.log(path,'wheel positions',positions.length,positions.at(-1))
+   assert.ok(positions.length>=4&&Math.abs(positions.at(-1)-480)<3)
+ }
+ await go('/')
+ // A new input should cancel the remaining eased wheel distance.
+ await page.mouse.move(550,490)
+ await page.mouse.wheel(0,620)
+ await page.waitForFunction(()=>scrollY>0)
+ await page.keyboard.press('Escape')
+ const stopped=await page.evaluate(()=>scrollY)
+ await page.waitForTimeout(320)
+ assert.ok(stopped>0&&stopped<620&&await page.evaluate(()=>scrollY)===stopped,'wheel interrupt')
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}))
+ const platform=page.locator('.desktop-nav button').first()
+ await platform.click()
+ await page.keyboard.press('Escape')
+ await platform.click()
+ await page.locator('#desktop-menu').waitFor()
+ await page.waitForTimeout(300)
+ assert.equal(await page.locator('#desktop-menu').count(),1)
+ await page.keyboard.press('Escape')
+ await page.locator('#desktop-menu').waitFor({state:'hidden'})
+ await go('/platform/pv-signal/')
+ const tabs=page.locator('.step-tabs button')
+ const tour=page.locator('.tour')
+ const initial=(await tour.boundingBox()).y+await page.evaluate(()=>scrollY)
+ for(const index of [1,2,0]){
+   await tabs.nth(index).click()
+   const y=(await tour.boundingBox()).y+await page.evaluate(()=>scrollY)
+   assert.ok(Math.abs(initial-y)<2,'step panel displaced tour')
+ }
+ console.log('Wheel interruption, rapid menu toggling and step alignment verified')
+ await go('/')
+ const cta=page.locator('.hero-actions .button').first()
+ await cta.hover()
+ await page.waitForTimeout(260)
+ assert.notEqual(await cta.evaluate(e=>getComputedStyle(e).translate),'none')
+ assert.notEqual(await cta.locator('svg').evaluate(e=>getComputedStyle(e).translate),'none')
+ for(const width of [1440,768,390,360]){
+   await page.setViewportSize({width,height:900})
+   await go('/insights/')
+   const row=page.locator('.resource-row:has(.row-image)').first()
+   const image=row.locator('img')
+   await image.scrollIntoViewIfNeeded()
+   await image.evaluate(i=>i.decode())
+   await page.waitForTimeout(300)
+   const ratio=async el=>assert.ok(await el.evaluate(i=>Math.abs(i.width/i.height-16/9)<.04))
+   await ratio(image)
+   await page.screenshot({path:'output/demo-list-'+width+'.png'})
+   await go(await row.getAttribute('href'))
+   await ratio(page.locator('img.page-cover'))
+   await page.screenshot({path:'output/demo-article-'+width+'.png'})
+ }
+ await page.emulateMedia({reducedMotion:'reduce'})
+ await go('/insights/')
+ assert.equal(await page.evaluate(()=>getComputedStyle(document.documentElement).scrollBehavior),'auto')
+ assert.equal(await page.locator('h1').first().evaluate(e=>getComputedStyle(e).animationName),'none')
+ console.log('Button, icon, heading, reduced motion and 16:9 checks passed')
+}finally{await browser.close()}

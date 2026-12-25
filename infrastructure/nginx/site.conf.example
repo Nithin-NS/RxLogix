@@ -1,0 +1,35 @@
+# Replace the hostname and certificate paths for the approved staging environment.
+limit_req_zone $binary_remote_addr zone=rx_api:10m rate=30r/m;
+server {
+  listen 80;
+  server_name staging.example.test;
+  return 301 https://$host$request_uri;
+}
+server {
+  listen 443 ssl;
+  server_name staging.example.test;
+  ssl_certificate /run/secrets/tls.crt;
+  ssl_certificate_key /run/secrets/tls.key;
+  add_header Strict-Transport-Security "max-age=31536000" always;
+  add_header X-Content-Type-Options nosniff always;
+  add_header Referrer-Policy strict-origin-when-cross-origin always;
+  add_header X-Frame-Options DENY always;
+  add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+  # Avoid logging query strings or request bodies.
+  access_log off;
+  location /api/ {
+    limit_req zone=rx_api burst=30 nodelay;
+    limit_req_status 429;
+    client_max_body_size 12k;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_pass http://127.0.0.1:3000;
+  }
+  location / {
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_pass http://127.0.0.1:3000;
+  }
+}

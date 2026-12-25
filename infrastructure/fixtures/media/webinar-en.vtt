@@ -1,0 +1,18 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.487
+This development walkthrough uses synthetic information. Start by opening sample alert S zero one. The alert is a prompt for review, and the reviewer checks the supporting information.
+
+00:00:13.487 --> 00:00:26.124
+The example includes two fictional case references. Open each reference to inspect its recorded context. Check whether the available information is sufficient for the review question.
+
+00:00:26.124 --> 00:00:38.347
+The reviewer records the question and the evidence considered. In this example, the event date needs clarification. A follow-up request records which detail is missing.
+
+00:00:38.347 --> 00:00:51.489
+The response returns to the reviewer. The reviewer checks the updated information, records the rationale and saves the disposition. The decision remains connected to the original alert.
+
+00:00:51.489 --> 00:01:05.481
+The decision history shows the alert, supporting references, follow-up and reviewer action. This concludes the synthetic signal review walkthrough. Explore the product page for the contextual demo.
+
+

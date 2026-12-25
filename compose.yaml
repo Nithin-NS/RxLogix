@@ -1,0 +1,109 @@
+name: rxlogix-development
+services:
+  web:
+    profiles: [app]
+    build:
+      context: .
+      target: web
+    environment:
+      NUXT_DATABASE_URL: postgresql://rx_app:rx-dev-only@postgres:5432/rxlogix
+      NUXT_SAFETY_DATABASE_URL: postgresql://safety_app:safety-dev-only@postgres:5432/safety
+      NUXT_SESSION_SECRET: local-development-session-secret-only
+      NUXT_PUBLIC_SITE_URL: http://localhost:3000
+      NUXT_PUBLIC_ENVIRONMENT: development
+      NUXT_PREVIEW_SECRET: ${NUXT_PREVIEW_SECRET:-}
+      NUXT_EDITORIAL_SECRET: ${NUXT_EDITORIAL_SECRET:-}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: ['./.data:/app/.data']
+  worker:
+    profiles: [app]
+    build:
+      context: .
+      target: worker
+    environment:
+      NUXT_DATABASE_URL: postgresql://rx_app:rx-dev-only@postgres:5432/rxlogix
+      NUXT_PUBLIC_ENVIRONMENT: development
+      NUXT_LEAD_ADAPTER: local
+      NUXT_MEILI_URL: http://meilisearch:7700
+      NUXT_MEILI_KEY: local-search-key-change-me-123456
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./.data:/app/.data
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD: local-postgres-only
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./infrastructure/postgres/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+      - ./infrastructure/postgres:/schema:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  meilisearch:
+    image: getmeili/meilisearch:v1.15
+    environment:
+      MEILI_MASTER_KEY: local-search-key-change-me-123456
+      MEILI_ENV: development
+    ports: ["127.0.0.1:7700:7700"]
+    volumes: ["search-data:/meili_data"]
+  backup:
+    image: postgres:17-alpine
+    profiles: [ops]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGUSER: postgres
+      PGPASSWORD: local-postgres-only
+    entrypoint: ["/bin/sh", "/ops/backup.sh"]
+    volumes:
+      - ./infrastructure/ops:/ops:ro
+      - backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "test -n \"$(find /backups -name database-ok -mmin -1500 -print -quit)\""]
+      interval: 5m
+      timeout: 10s
+      retries: 2
+  media-backup:
+    image: postgres:17-alpine
+    profiles: [ops]
+    entrypoint: ["/bin/sh", "-ec", "while true; do dest=/backups/$$(date -u +%Y%m%dT%H%M%SZ); mkdir -p $$dest; tar -czf $$dest/uploads.tar.gz -C /uploads .; touch $$dest/media-ok; sleep 86400; done"]
+    volumes:
+      - ./.data/uploads:/uploads:ro
+      - backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "test -n \"$$(find /backups -name media-ok -mmin -1500 -print -quit)\""]
+      interval: 5m
+      timeout: 10s
+      retries: 2
+  restore:
+    image: postgres:17-alpine
+    profiles: [restore]
+    environment:
+      PGHOST: postgres
+      PGUSER: postgres
+      PGPASSWORD: local-postgres-only
+      RESTORE_DATABASE: ${RESTORE_DATABASE:-}
+      RESTORE_FILE: ${RESTORE_FILE:-}
+    entrypoint: ["/bin/sh", "/ops/restore.sh"]
+    volumes:
+      - ./infrastructure/ops:/ops:ro
+      - backups:/backups:ro
+volumes:
+  postgres-data:
+  search-data:
+  backups:
+
+
+
+

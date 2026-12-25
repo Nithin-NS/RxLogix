@@ -1,0 +1,48 @@
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-01',
+  devtools: { enabled: false },
+  modules: ['@nuxtjs/i18n'],
+  i18n: {
+    strategy: 'prefix_except_default',
+    defaultLocale: 'en',
+    locales: [{ code: 'en', language: 'en-US' }, { code: 'ja', language: 'ja-JP' }],
+    detectBrowserLanguage: false,
+  },
+  css: ['~/assets/css/main.css', '~/assets/css/edition.css'],
+  // The Nuxt and Tailwind packages can resolve distinct Vite type versions.
+  vite: { plugins: [tailwindcss() as never] },
+  typescript: { strict: true, typeCheck: false },
+  nitro: {
+    // Bundle the HTML parsers on Windows where Nitro cannot always link their nested versions.
+    externals: process.platform === 'win32' ? {
+      inline: ['sanitize-html', 'html-to-text', '@selderee/plugin-htmlparser2', 'htmlparser2', 'domhandler', 'domutils', 'dom-serializer', 'domelementtype', 'entities', 'escape-string-regexp'],
+    } : {},
+    compressPublicAssets: { gzip: true, brotli: true },
+    serverAssets: [{ baseName: 'development-media', dir: './infrastructure/fixtures/media' }],
+  },
+  runtimeConfig: {
+    databaseUrl: '',
+    safetyDatabaseUrl: '',
+    leadAdapter: 'local',
+    sessionSecret: '',
+    trustedProxy: false,
+    salesforceUrl: '',
+    salesforceToken: '',
+    editorialSecret: '',
+    previewSecret: '',
+    meiliUrl: '',
+    meiliKey: '',
+    cmsWebhookSecret: '',
+    public: { siteUrl: 'http://localhost:3000', environment: 'staging', performanceMonitoring: false },
+  },
+  $development: { runtimeConfig: { public: { environment: 'development' } } },
+  routeRules: {
+    '/admin/**': { cache: false, headers: { 'cache-control': 'private, no-store', 'x-robots-tag': 'noindex', 'x-frame-options': 'DENY' } },
+    '/api/**': { cache: false, headers: { 'cache-control': 'private, no-store' } },
+    '/confirmation': { cache: false },
+    '/ja/confirmation': { cache: false },
+    '/preview/**': { cache: false, headers: { 'x-robots-tag': 'noindex, nofollow' } },
+  },
+})

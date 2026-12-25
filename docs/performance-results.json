@@ -1,0 +1,1268 @@
+{
+  "date": "2026-12-23T17:22:19.642Z",
+  "profile": "Chromium Pixel 7 emulation, 150ms latency, 1.6Mbps down, 0.75Mbps up, cache disabled, new context per run",
+  "base": "http://127.0.0.1:3001",
+  "expectedRoutes": 126,
+  "results": [
+    {
+      "path": "/",
+      "milliseconds": [
+        1806,
+        1807,
+        1808
+      ],
+      "median": 1807,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/",
+      "milliseconds": [
+        1764,
+        1763,
+        1763
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/architecture/",
+      "milliseconds": [
+        1763,
+        1766,
+        1765
+      ],
+      "median": 1765,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-case-management/",
+      "milliseconds": [
+        1766,
+        1763,
+        1764
+      ],
+      "median": 1764,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-triage/",
+      "milliseconds": [
+        1762,
+        1764,
+        1764
+      ],
+      "median": 1764,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-gateway/",
+      "milliseconds": [
+        1762,
+        1763,
+        1764
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-portal/",
+      "milliseconds": [
+        1763,
+        1762,
+        1764
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-reports/",
+      "milliseconds": [
+        1762,
+        1763,
+        1765
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-central/",
+      "milliseconds": [
+        1763,
+        1762,
+        1764
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-quality/",
+      "milliseconds": [
+        1764,
+        1763,
+        1763
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-publisher/",
+      "milliseconds": [
+        1763,
+        1763,
+        1764
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-agreements/",
+      "milliseconds": [
+        1764,
+        1763,
+        1762
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-signal/",
+      "milliseconds": [
+        1762,
+        1762,
+        1765
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-risk-manager/",
+      "milliseconds": [
+        1761,
+        1762,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-analytics/",
+      "milliseconds": [
+        1762,
+        1764,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-clinical/",
+      "milliseconds": [
+        1762,
+        1760,
+        1760
+      ],
+      "median": 1760,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/platform/pv-datahub/",
+      "milliseconds": [
+        1762,
+        1762,
+        1763
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/human-health/",
+      "milliseconds": [
+        1761,
+        1760,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/animal-health/",
+      "milliseconds": [
+        1761,
+        1763,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/medical-devices/",
+      "milliseconds": [
+        1762,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/cosmetovigilance/",
+      "milliseconds": [
+        1763,
+        1761,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/product-safety-complaints/",
+      "milliseconds": [
+        1761,
+        1762,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/medical-affairs/",
+      "milliseconds": [
+        1761,
+        1762,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/medical-inquiries/",
+      "milliseconds": [
+        1761,
+        1761,
+        1764
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/solutions/medication-errors/",
+      "milliseconds": [
+        1760,
+        1762,
+        1760
+      ],
+      "median": 1760,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/pvone-ai/",
+      "milliseconds": [
+        1762,
+        1761,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/pvone-ai/agents/",
+      "milliseconds": [
+        1762,
+        1762,
+        1763
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/pvone-ai/governance/",
+      "milliseconds": [
+        1762,
+        1764,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/why-rxlogix/",
+      "milliseconds": [
+        1762,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/build-vs-buy/",
+      "milliseconds": [
+        1763,
+        1761,
+        1764
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ownership-costs/",
+      "milliseconds": [
+        1760,
+        1761,
+        1760
+      ],
+      "median": 1760,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/roi/",
+      "milliseconds": [
+        1762,
+        1762,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/regulatory-adoption/",
+      "milliseconds": [
+        1761,
+        1761,
+        1760
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/innovation/",
+      "milliseconds": [
+        1761,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/trust/",
+      "milliseconds": [
+        1762,
+        1761,
+        1763
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/interact/",
+      "milliseconds": [
+        1761,
+        1761,
+        1763
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/case-studies/",
+      "milliseconds": [
+        1761,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/webinars/",
+      "milliseconds": [
+        1761,
+        1762,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/podcasts/",
+      "milliseconds": [
+        1762,
+        1761,
+        1760
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/events/",
+      "milliseconds": [
+        1761,
+        1762,
+        1760
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/publications/",
+      "milliseconds": [
+        1762,
+        1762,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/insights/",
+      "milliseconds": [
+        1761,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/news/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/company/",
+      "milliseconds": [
+        1761,
+        1763,
+        1763
+      ],
+      "median": 1763,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/leadership/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/locations/",
+      "milliseconds": [
+        1761,
+        1761,
+        1763
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/careers/",
+      "milliseconds": [
+        1764,
+        1760,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/partners/",
+      "milliseconds": [
+        1762,
+        1761,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/contact/",
+      "milliseconds": [
+        1762,
+        1761,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/request-a-demo/",
+      "milliseconds": [
+        1873,
+        1875,
+        1873
+      ],
+      "median": 1873,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/site-search/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/privacy/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/safety-reporting/",
+      "milliseconds": [
+        1762,
+        1761,
+        1760
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/events/workflow-review-event/",
+      "milliseconds": [
+        1763,
+        1761,
+        1762
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/webinars/workflow-review-webinar/",
+      "milliseconds": [
+        1760,
+        1760,
+        1764
+      ],
+      "median": 1760,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/webinars/signal-review-walkthrough/",
+      "milliseconds": [
+        1760,
+        1762,
+        1764
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/insights/reporting-workflow-notes/",
+      "milliseconds": [
+        1761,
+        1761,
+        1762
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/case-studies/connected-case-review/",
+      "milliseconds": [
+        1761,
+        1762,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/podcasts/reporting-conversation/",
+      "milliseconds": [
+        1762,
+        1761,
+        1763
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/events/workflow-review-session/",
+      "milliseconds": [
+        1761,
+        1762,
+        1760
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/publications/safety-workflow-reference/",
+      "milliseconds": [
+        1762,
+        1762,
+        1761
+      ],
+      "median": 1762,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/news/development-site-update/",
+      "milliseconds": [
+        1761,
+        1761,
+        1761
+      ],
+      "median": 1761,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/",
+      "milliseconds": [
+        2731,
+        2731,
+        2730
+      ],
+      "median": 2731,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/architecture/",
+      "milliseconds": [
+        2679,
+        2679,
+        2678
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-case-management/",
+      "milliseconds": [
+        2679,
+        2679,
+        2678
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-triage/",
+      "milliseconds": [
+        2679,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-gateway/",
+      "milliseconds": [
+        2682,
+        2678,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-portal/",
+      "milliseconds": [
+        2678,
+        2678,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-reports/",
+      "milliseconds": [
+        2680,
+        2680,
+        2679
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-central/",
+      "milliseconds": [
+        2678,
+        2679,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-quality/",
+      "milliseconds": [
+        2680,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-publisher/",
+      "milliseconds": [
+        2679,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-agreements/",
+      "milliseconds": [
+        2680,
+        2681,
+        2680
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-signal/",
+      "milliseconds": [
+        2682,
+        2680,
+        2679
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-risk-manager/",
+      "milliseconds": [
+        2679,
+        2678,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-analytics/",
+      "milliseconds": [
+        2678,
+        2679,
+        2680
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-clinical/",
+      "milliseconds": [
+        2678,
+        2678,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/platform/pv-datahub/",
+      "milliseconds": [
+        2677,
+        2678,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/",
+      "milliseconds": [
+        2678,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/human-health/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/animal-health/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/medical-devices/",
+      "milliseconds": [
+        2679,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/cosmetovigilance/",
+      "milliseconds": [
+        2679,
+        2678,
+        2677
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/product-safety-complaints/",
+      "milliseconds": [
+        2679,
+        2678,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/medical-affairs/",
+      "milliseconds": [
+        2680,
+        2680,
+        2678
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/medical-inquiries/",
+      "milliseconds": [
+        2680,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/solutions/medication-errors/",
+      "milliseconds": [
+        2678,
+        2682,
+        2680
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/pvone-ai/",
+      "milliseconds": [
+        2678,
+        2677,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/pvone-ai/agents/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/pvone-ai/governance/",
+      "milliseconds": [
+        2678,
+        2677,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/why-rxlogix/",
+      "milliseconds": [
+        2678,
+        2677,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/build-vs-buy/",
+      "milliseconds": [
+        2678,
+        2679,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/ownership-costs/",
+      "milliseconds": [
+        2679,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/roi/",
+      "milliseconds": [
+        2678,
+        2680,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/regulatory-adoption/",
+      "milliseconds": [
+        2678,
+        2679,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/innovation/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/trust/",
+      "milliseconds": [
+        2679,
+        2678,
+        2680
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/interact/",
+      "milliseconds": [
+        2678,
+        2680,
+        2677
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/case-studies/",
+      "milliseconds": [
+        2677,
+        2679,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/webinars/",
+      "milliseconds": [
+        2679,
+        2678,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/podcasts/",
+      "milliseconds": [
+        2677,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/events/",
+      "milliseconds": [
+        2678,
+        2679,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/publications/",
+      "milliseconds": [
+        2678,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/insights/",
+      "milliseconds": [
+        2679,
+        2678,
+        2677
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/news/",
+      "milliseconds": [
+        2678,
+        2679,
+        2688
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/company/",
+      "milliseconds": [
+        2682,
+        2680,
+        2683
+      ],
+      "median": 2682,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/leadership/",
+      "milliseconds": [
+        2680,
+        2685,
+        2685
+      ],
+      "median": 2685,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/locations/",
+      "milliseconds": [
+        2680,
+        2681,
+        2680
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/careers/",
+      "milliseconds": [
+        2682,
+        2681,
+        2680
+      ],
+      "median": 2681,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/partners/",
+      "milliseconds": [
+        2681,
+        2680,
+        2680
+      ],
+      "median": 2680,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/contact/",
+      "milliseconds": [
+        2680,
+        2679,
+        2678
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/request-a-demo/",
+      "milliseconds": [
+        2798,
+        2799,
+        2798
+      ],
+      "median": 2798,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/site-search/",
+      "milliseconds": [
+        2683,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/privacy/",
+      "milliseconds": [
+        2679,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/safety-reporting/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/events/workflow-review-event/",
+      "milliseconds": [
+        2678,
+        2680,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/webinars/workflow-review-webinar/",
+      "milliseconds": [
+        2678,
+        2679,
+        2679
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/webinars/signal-review-walkthrough/",
+      "milliseconds": [
+        2678,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/insights/reporting-workflow-notes/",
+      "milliseconds": [
+        2679,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/case-studies/connected-case-review/",
+      "milliseconds": [
+        2678,
+        2678,
+        2679
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/podcasts/reporting-conversation/",
+      "milliseconds": [
+        2680,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/events/workflow-review-session/",
+      "milliseconds": [
+        2679,
+        2679,
+        2678
+      ],
+      "median": 2679,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/publications/safety-workflow-reference/",
+      "milliseconds": [
+        2681,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    },
+    {
+      "path": "/ja/news/development-site-update/",
+      "milliseconds": [
+        2679,
+        2678,
+        2678
+      ],
+      "median": 2678,
+      "underThreeSeconds": true
+    }
+  ]
+}

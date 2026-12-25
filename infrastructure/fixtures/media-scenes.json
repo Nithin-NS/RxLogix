@@ -1,0 +1,18 @@
+{
+  "film": [
+    {"title":"Drug safety workflows","en":"A safety report arrives. The team reviews the information and identifies a missing detail.","ja":"安全性報告を受領します。チームは情報を確認し、不足項目を特定します。"},
+    {"title":"Follow-up and review","en":"The reviewer requests the event date. The response returns to the case for review.","ja":"レビュアーは発生日を確認します。回答が症例レビューに戻ります。"},
+    {"title":"Connected platform","en":"Case management, reporting and signal review share a connected workflow. Explore the platform to learn more.","ja":"症例管理、報告、シグナルレビューが連携します。プラットフォームで詳細をご覧ください。"}
+  ],
+  "webinar": [
+    {"title":"Opening an alert","en":"This development walkthrough uses synthetic information. Start by opening sample alert S zero one. The alert is a prompt for review, and the reviewer checks the supporting information.","ja":"この開発用解説は架空の情報を使用します。サンプルアラートS01を開き、関連情報を確認します。"},
+    {"title":"Supporting cases","en":"The example includes two fictional case references. Open each reference to inspect its recorded context. Check whether the available information is sufficient for the review question.","ja":"例には二つの架空の症例参照があります。各参照を開き、記録された情報を確認します。"},
+    {"title":"Documenting assessment","en":"The reviewer records the question and the evidence considered. In this example, the event date needs clarification. A follow-up request records which detail is missing.","ja":"レビュアーは確認事項と検討した根拠を記録します。この例では発生日の追加確認を依頼します。"},
+    {"title":"Recording a decision","en":"The response returns to the reviewer. The reviewer checks the updated information, records the rationale and saves the disposition. The decision remains connected to the original alert.","ja":"回答がレビュアーに戻ります。更新情報を確認し、理由と判断を元のアラートに関連付けて保存します。"},
+    {"title":"Review history","en":"The decision history shows the alert, supporting references, follow-up and reviewer action. This concludes the synthetic signal review walkthrough. Explore the product page for the contextual demo.","ja":"判断履歴にはアラート、関連参照、追加調査、担当者の対応が表示されます。製品ページからデモを依頼できます。"}
+  ],
+  "podcast": [
+    {"title":"Reporting workflow conversation","en":"This is a synthetic development conversation about reporting. A periodic summary covers a defined reporting period. A focused query answers a narrower question using selected data.","ja":"報告に関する開発用の架空の解説です。定期サマリーは指定期間を対象とし、個別照会は特定の問いを確認します。"},
+    {"title":"Reviewing the output","en":"In both workflows, the reviewer checks the data selection and the resulting summary. The next step is to record the review and prepare the output for the responsible team.","ja":"どちらの手順でも、担当者はデータとサマリーを確認します。次にレビューを記録し、担当チーム向けの出力を準備します。"}
+  ]
+}

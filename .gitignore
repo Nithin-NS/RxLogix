@@ -1,0 +1,13 @@
+node_modules/
+.nuxt/
+.output/
+.env
+.data/
+coverage/
+playwright-report/
+test-results/
+.hallmark/
+*.log
+RxLogix_Website_Requirements.xlsx
+RxLogix-Website-Plan.md
+RxLogix-Codex-Prompt.md

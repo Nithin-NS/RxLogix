@@ -1,0 +1,4 @@
+.desktop-nav, .desktop-utilities, .mobile-toggle { display: none; }
+.no-script-nav { padding: 12px 20px; border-top: 1px solid var(--line); max-height: 55vh; overflow-y: auto; }
+.no-script-nav a, .no-script-nav summary { display: block; padding: 10px 0; min-height: 44px; }
+.no-script-nav a { color: var(--orange-dark); }

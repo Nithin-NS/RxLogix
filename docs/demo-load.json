@@ -1,0 +1,505 @@
+{
+  "profile": "Mobile Chromium, Pixel 7, 150 ms latency, 1.6 Mbps down, 750 kbps up, four parallel pages with independent throttling, three uncached loads per URL, milliseconds",
+  "results": [
+    {
+      "path": "/platform/",
+      "samples": [
+        2373,
+        2201,
+        2209
+      ],
+      "median": 2209,
+      "pass": true
+    },
+    {
+      "path": "/",
+      "samples": [
+        2369,
+        2323,
+        2198
+      ],
+      "median": 2323,
+      "pass": true
+    },
+    {
+      "path": "/platform/pv-signal/",
+      "samples": [
+        2400,
+        2324,
+        2236
+      ],
+      "median": 2324,
+      "pass": true
+    },
+    {
+      "path": "/platform/architecture/",
+      "samples": [
+        2431,
+        2331,
+        2261
+      ],
+      "median": 2331,
+      "pass": true
+    },
+    {
+      "path": "/solutions/",
+      "samples": [
+        2224,
+        2176,
+        2202
+      ],
+      "median": 2202,
+      "pass": true
+    },
+    {
+      "path": "/solutions/human-health/",
+      "samples": [
+        2223,
+        2174,
+        2182
+      ],
+      "median": 2182,
+      "pass": true
+    },
+    {
+      "path": "/pvone-ai/",
+      "samples": [
+        2258,
+        2173,
+        2197
+      ],
+      "median": 2197,
+      "pass": true
+    },
+    {
+      "path": "/pvone-ai/agents/",
+      "samples": [
+        2266,
+        2196,
+        2213
+      ],
+      "median": 2213,
+      "pass": true
+    },
+    {
+      "path": "/why-rxlogix/",
+      "samples": [
+        2191,
+        2185,
+        2195
+      ],
+      "median": 2191,
+      "pass": true
+    },
+    {
+      "path": "/interact/",
+      "samples": [
+        2274,
+        2217,
+        2226
+      ],
+      "median": 2226,
+      "pass": true
+    },
+    {
+      "path": "/insights/demo-insights-duplicate-review/",
+      "samples": [
+        2510,
+        2369,
+        2358
+      ],
+      "median": 2369,
+      "pass": true
+    },
+    {
+      "path": "/insights/",
+      "samples": [
+        2684,
+        2523,
+        2529
+      ],
+      "median": 2529,
+      "pass": true
+    },
+    {
+      "path": "/company/",
+      "samples": [
+        2182,
+        2172,
+        2196
+      ],
+      "median": 2182,
+      "pass": true
+    },
+    {
+      "path": "/careers/",
+      "samples": [
+        2199,
+        2197,
+        2185
+      ],
+      "median": 2197,
+      "pass": true
+    },
+    {
+      "path": "/careers/duplicate-review-specialist/",
+      "samples": [
+        2192,
+        2185,
+        2182
+      ],
+      "median": 2185,
+      "pass": true
+    },
+    {
+      "path": "/contact/",
+      "samples": [
+        2169,
+        2175,
+        2195
+      ],
+      "median": 2175,
+      "pass": true
+    },
+    {
+      "path": "/request-a-demo/",
+      "samples": [
+        2251,
+        2257,
+        2253
+      ],
+      "median": 2253,
+      "pass": true
+    },
+    {
+      "path": "/site-search/",
+      "samples": [
+        2189,
+        2192,
+        2192
+      ],
+      "median": 2192,
+      "pass": true
+    },
+    {
+      "path": "/privacy/",
+      "samples": [
+        2172,
+        2173,
+        2181
+      ],
+      "median": 2173,
+      "pass": true
+    },
+    {
+      "path": "/confirmation/",
+      "samples": [
+        2856,
+        2850,
+        2856
+      ],
+      "median": 2856,
+      "pass": true
+    },
+    {
+      "path": "/safety-reporting/",
+      "samples": [
+        2167,
+        2178,
+        2176
+      ],
+      "median": 2176,
+      "pass": true
+    },
+    {
+      "path": "/ja/",
+      "samples": [
+        1965,
+        1946,
+        1958
+      ],
+      "median": 1958,
+      "pass": true
+    },
+    {
+      "path": "/ja/insights/",
+      "samples": [
+        2276,
+        2253,
+        2253
+      ],
+      "median": 2253,
+      "pass": true
+    },
+    {
+      "path": "/ja/leadership/",
+      "samples": [
+        1945,
+        1957,
+        1937
+      ],
+      "median": 1945,
+      "pass": true
+    },
+    {
+      "path": "/ja/platform/pv-signal/",
+      "samples": [
+        1976,
+        2033,
+        2136
+      ],
+      "median": 2033,
+      "pass": true
+    },
+    {
+      "path": "/pvone-ai/governance/",
+      "samples": [
+        2186,
+        2200,
+        2179
+      ],
+      "median": 2186,
+      "pass": true
+    },
+    {
+      "path": "/innovation/",
+      "samples": [
+        2205,
+        2652,
+        2198
+      ],
+      "median": 2205,
+      "pass": true
+    },
+    {
+      "path": "/regulatory-adoption/",
+      "samples": [
+        2214,
+        2533,
+        2195
+      ],
+      "median": 2214,
+      "pass": true
+    },
+    {
+      "path": "/build-vs-buy/",
+      "samples": [
+        2184,
+        2187,
+        2208
+      ],
+      "median": 2187,
+      "pass": true
+    },
+    {
+      "path": "/ownership-costs/",
+      "samples": [
+        2183,
+        2192,
+        2252
+      ],
+      "median": 2192,
+      "pass": true
+    },
+    {
+      "path": "/roi/",
+      "samples": [
+        2217,
+        2252,
+        2261
+      ],
+      "median": 2252,
+      "pass": true
+    },
+    {
+      "path": "/trust/",
+      "samples": [
+        2193,
+        2233,
+        2284
+      ],
+      "median": 2233,
+      "pass": true
+    },
+    {
+      "path": "/leadership/",
+      "samples": [
+        2263,
+        2202,
+        2216
+      ],
+      "median": 2216,
+      "pass": true
+    },
+    {
+      "path": "/locations/",
+      "samples": [
+        2226,
+        2286,
+        2367
+      ],
+      "median": 2286,
+      "pass": true
+    },
+    {
+      "path": "/case-studies/",
+      "samples": [
+        2204,
+        2234,
+        2203
+      ],
+      "median": 2204,
+      "pass": true
+    },
+    {
+      "path": "/partners/",
+      "samples": [
+        2262,
+        2353,
+        2280
+      ],
+      "median": 2280,
+      "pass": true
+    },
+    {
+      "path": "/case-studies/demo-case-studies-duplicate-review/",
+      "samples": [
+        2214,
+        2177,
+        2183
+      ],
+      "median": 2183,
+      "pass": true
+    },
+    {
+      "path": "/webinars/",
+      "samples": [
+        2306,
+        2229,
+        2188
+      ],
+      "median": 2229,
+      "pass": true
+    },
+    {
+      "path": "/webinars/workflow-review-webinar/",
+      "samples": [
+        2178,
+        2184,
+        2184
+      ],
+      "median": 2184,
+      "pass": true
+    },
+    {
+      "path": "/events/",
+      "samples": [
+        2195,
+        2170,
+        2175
+      ],
+      "median": 2175,
+      "pass": true
+    },
+    {
+      "path": "/events/workflow-review-event/",
+      "samples": [
+        2176,
+        2191,
+        2169
+      ],
+      "median": 2176,
+      "pass": true
+    },
+    {
+      "path": "/news/",
+      "samples": [
+        2382,
+        2402,
+        2380
+      ],
+      "median": 2382,
+      "pass": true
+    },
+    {
+      "path": "/podcasts/",
+      "samples": [
+        2199,
+        2189,
+        2259
+      ],
+      "median": 2199,
+      "pass": true
+    },
+    {
+      "path": "/news/demo-news-duplicate-review/",
+      "samples": [
+        2370,
+        2384,
+        2389
+      ],
+      "median": 2384,
+      "pass": true
+    },
+    {
+      "path": "/podcasts/demo-podcasts-duplicate-review/",
+      "samples": [
+        2191,
+        2179,
+        2186
+      ],
+      "median": 2186,
+      "pass": true
+    },
+    {
+      "path": "/publications/",
+      "samples": [
+        2285,
+        2193,
+        2189
+      ],
+      "median": 2193,
+      "pass": true
+    },
+    {
+      "path": "/publications/demo-publications-duplicate-review/",
+      "samples": [
+        2327,
+        2183,
+        2187
+      ],
+      "median": 2187,
+      "pass": true
+    },
+    {
+      "path": "/locations/example-japan-office/",
+      "samples": [
+        2193,
+        2185,
+        2185
+      ],
+      "median": 2185,
+      "pass": true
+    },
+    {
+      "path": "/webinars/signal-review-walkthrough/",
+      "samples": [
+        2180,
+        2175,
+        2181
+      ],
+      "median": 2180,
+      "pass": true
+    },
+    {
+      "path": "/podcasts/reporting-conversation/",
+      "samples": [
+        2192,
+        2201,
+        2176
+      ],
+      "median": 2192,
+      "pass": true
+    }
+  ]
+}
