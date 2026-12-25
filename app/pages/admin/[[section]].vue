@@ -327,7 +327,7 @@ watch(()=>route.fullPath,()=>{trash.value=false;notice.value='';if(session.value
                 <label v-else :class="{span:long(key)}">{{ area==='product'&&key.startsWith('body')?'Workflow steps':fieldLabel(key) }}{{ required(key)?' *':'' }}
                 <select v-if="choices(key)" v-model="form[key]" :required="required(key)"><option value="">Select…</option><option v-for="o in choices(key)" :key="o.value" :value="o.value">{{ o.label }}</option></select>
                 <input v-else-if="['rights','restricted'].includes(key)" v-model="form[key]" type="checkbox">
-                <textarea v-else-if="long(key)" v-model="form[key]" :rows="key.startsWith('body')?7:3" :required="required(key)"/>
+                <textarea v-else-if="long(key)" v-model="form[key] as string" :rows="key.startsWith('body')?7:3" :required="required(key)"/>
                 <input v-else-if="key.endsWith('_at')||key==='detail_date'" type="datetime-local" :value="form[key]?localDateTime(String(form[key]),editorZone):''" @change="setDate(key, $event.target as HTMLInputElement)">
                 <input v-else v-model="form[key]" :placeholder="key==='slug'?slugify(String(form.title||'')):undefined" :type="key.endsWith('_url')?'url':'text'" :required="required(key)">
                 <small v-if="dateErrors[key]" role="alert">{{ dateErrors[key] }}</small>

@@ -21,7 +21,7 @@ for (const prefix of ['', '/ja']) {
     await expect(page).not.toHaveURL(/location=Japan/)
     await page.locator('.office h2 a').first().click()
     await expect(page.locator('.office')).toHaveCount(1)
-    for(const path of ['/webinars/workflow-review-webinar/','/events/demo-events-duplicate-review/']){
+    for(const path of ['/webinars/workflow-review-webinar/','/events/workflow-review-event/']){
       await visit(path)
       const actions=page.locator('.booking-actions')
       const calendar=actions.locator('a')

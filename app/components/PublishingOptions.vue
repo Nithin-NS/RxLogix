@@ -39,7 +39,7 @@ async function upload(event:Event){
     <p class="span">Leave blank to generate titles and descriptions from each language’s content. Enter your own to override them.</p>
     <template v-for="lang in ['', 'Ja']" :key="lang">
       <label>SEO title {{ lang?'(Japanese)':'' }}<input :value="record['seoTitle'+lang]" :placeholder="String(record['metaTitle'+lang]||record.title||'Automatic')" @input="update('seoTitle'+lang,$event)"></label>
-      <label>SEO description {{ lang?'(Japanese)':'' }}<textarea rows="3" :value="record['seoDescription'+lang]??''" :placeholder="String(record['metaDescription'+lang]||'Automatic')" @input="update('seoDescription'+lang,$event)"/></label>
+      <label>SEO description {{ lang?'(Japanese)':'' }}<textarea rows="3" :value="String(record['seoDescription'+lang]??'')" :placeholder="String(record['metaDescription'+lang]||'Automatic')" @input="update('seoDescription'+lang,$event)"/></label>
     </template>
   </fieldset>
 </template>
