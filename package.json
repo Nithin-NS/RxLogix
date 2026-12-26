@@ -7,7 +7,7 @@
     "mailpit": "node scripts/mailpit.mjs",
     "dev": "node scripts/mailpit.mjs && nuxt dev --host 127.0.0.1",
     "build": "nuxt build",
-    "build:vercel": "npm run seed && npm run demo:populate && npm run setup:translation && npm run build",
+    "build:vercel": "nuxt build --preset vercel",
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
     "lint": "eslint .",

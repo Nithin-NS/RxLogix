@@ -15,6 +15,9 @@ export default defineNuxtConfig({
   vite: { plugins: [tailwindcss() as never] },
   typescript: { strict: true, typeCheck: false },
   nitro: {
+    // Local Windows builds cannot always create Nitro's per-route observability junctions.
+    // Keep the normal routing metadata on Vercel's Linux builders.
+    ...(process.platform === 'win32' ? { compatibilityDate: { default: '2026-12-01', vercel: '2025-07-14' } } : {}),
     // Bundle each parser with its consumer so serverless tracing cannot substitute a different module format.
     externals: {
       inline: ['sanitize-html', 'html-to-text', '@selderee/plugin-htmlparser2', 'htmlparser2', 'domhandler', 'domutils', 'dom-serializer', 'domelementtype', 'entities', 'escape-string-regexp'],

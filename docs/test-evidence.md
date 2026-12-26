@@ -93,3 +93,9 @@ The [workbook audit](workbook-audit.md) distinguishes source references, route c
 The production build, type check, ESLint, 21 unit tests and 22 Chromium tests passed locally. The browser suite used an isolated copy of the development content. New bilingual checks cover hover and Escape across five menus, mobile inline playback, the solutions link, artwork loading in seven resource libraries and 14 distinct platform images. The film test also checks captions, play progress, absence of a dialog and transcript availability when the MP4 fails.
 
 The visual and motion scripts passed. The responsive edition check reported no findings at 360, 390, 768, 1024 and 1440 CSS pixels. Screenshots include output/menu0-1440.png, output/review-platform.png, output/review-case-studies.png, output/review-news.png and output/review-webinars.png. These are emulated viewports, with no physical-device or production deployment checks.
+
+## npm and hosted runtime checks
+
+On Windows with Node 24.22.3, typecheck, lint, 21 unit tests, both Nuxt builds and 24 Chromium tests passed. The browser suite used an isolated development copy and included English and Japanese company pages, registration, navigation, media failure, reduced motion, forms and accessibility. Local Japanese translation returned text. The existing development server returned HTTP 200 on /, /leadership/, /locations/ and /admin/.
+
+The packaged Vercel function served six routes with and without Node require(ESM) support from an empty working directory. A read-only Neon catalog check found all expected columns in leads, outbox, visitor_events and web_vitals. No remote writes, delivery checks or Vercel deployment were performed. The local Vercel build skipped Windows-only junction creation. Nuxt emitted a CSS source map deprecation warning.

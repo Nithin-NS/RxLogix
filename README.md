@@ -2,6 +2,8 @@
 
 This repository contains the Nuxt 4 website, a local content and search stack, a durable inquiry queue, and acceptance documentation. The workbook remains the scope authority. All supplied examples and generated media are development material awaiting client review.
 
+See the [Vercel and Neon setup guide](docs/vercel-neon.md) for hosted previews and the current CMS limitations.
+
 ## Local website
 
 Use Node 24.15 or newer in the 24.x series with npm 11.

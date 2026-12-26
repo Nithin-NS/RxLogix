@@ -17,7 +17,11 @@ jobs:
       - run: npm exec -- tsx scripts/check-migration.ts
       - run: npm run build
       - run: npm exec -- tsx scripts/smoke-build.ts
+      - run: npm run build:vercel
+      - run: node --no-experimental-require-module scripts/smoke-vercel.mjs
       - run: npm exec -- playwright install --with-deps chromium
+      - run: npm run seed
+      - run: npm run demo:populate
       - run: npm run test:e2e
       - uses: actions/upload-artifact@v4
         if: failure()
