@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { valuePages } from '~~/shared/registry'
 import { calculateRoi } from '~~/shared/demo'
 import { products } from '~~/shared/registry'
@@ -12,7 +13,7 @@ const references = computed(() => company.value.filter(c => c.kind === 'referenc
 const certificates = computed(() => company.value.filter(c => c.kind === 'certification'))
 const documents = computed(() => company.value.filter(c => c.kind === 'document'))
 const values = computed(() => company.value.filter(c => c.kind === 'value'))
-const development=useRuntimeConfig().public.environment==='development'
+const development=demoContent(useRuntimeConfig())
 const requested = ref('')
 const releaseProduct = ref('')
 const resources = useResources()

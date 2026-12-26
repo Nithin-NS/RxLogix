@@ -1,3 +1,4 @@
+import { demoContent } from '../../shared/demo'
 import {displayOf} from '../../shared/display'
 import { rows, initialized } from '../services/cms'
 import { companyDetails, companyKind, developmentCompany, type CompanyEntry } from '../../shared/company'
@@ -8,7 +9,7 @@ import { localCareers } from '../services/local-careers'
 export default defineEventHandler(async event => {
   setHeader(event, 'Cache-Control', 'no-store')
   const config = useRuntimeConfig(event)
-  const development = config.public.environment === 'development'
+  const development = demoContent(config)
   const careers = development ? await localCareers().catch(() => {
     console.warn('Local careers database unavailable.')
     return []

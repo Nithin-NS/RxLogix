@@ -1,10 +1,11 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import type { CompanyEntry } from '~~/shared/company'
 const { words, locale } = useSite()
 const config = useRuntimeConfig()
 const entries = useState<CompanyEntry[]>('company-content', () => [])
 const approved = computed(() => entries.value.find(e => e.kind === 'ai-example' && e.slug === 'example-01'))
-const development = config.public.environment === 'development'
+const development = demoContent(config)
 const labels: Record<string, string> = { input: '入力', output: '出力', correction: '修正', outcome: '結果', model: 'モデル', confidence: '信頼度', reviewer: '確認担当' }
 </script>
 <template>

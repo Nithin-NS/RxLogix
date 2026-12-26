@@ -19,6 +19,10 @@ jobs:
       - run: npm exec -- tsx scripts/smoke-build.ts
       - run: npm run build:vercel
       - run: node --no-experimental-require-module scripts/smoke-vercel.mjs
+      - run: npm run build:vercel
+        env:
+          RX_SEED_DEMO: '1'
+      - run: node --no-experimental-require-module scripts/smoke-vercel.mjs --seeded
       - run: npm exec -- playwright install --with-deps chromium
       - run: npm run seed
       - run: npm run demo:populate

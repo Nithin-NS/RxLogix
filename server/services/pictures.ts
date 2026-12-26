@@ -14,6 +14,14 @@ export function visible(user:Identity,p:Picture){
 }
 export async function sendPicture(event:H3Event,p:Picture){
   setHeaders(event,{'content-type':p.type,'x-content-type-options':'nosniff','cache-control':'private, no-store','content-security-policy':"default-src 'none'; sandbox"})
+  if(useRuntimeConfig(event).public.seededPreview){
+    const assets=useStorage('assets:demo')
+    const key='articles/'+p.uuid
+    const card=getQuery(event).size==='card' ? await assets.getItemRaw<Uint8Array>(key+'.card.webp') : null
+    const bytes=card ?? await assets.getItemRaw<Uint8Array>(key)
+    if(!bytes)throw createError({statusCode:404})
+    return bytes
+  }
   const source=resolve(pictureDir,p.uuid)
   let original:Buffer
   try{original=readFileSync(source)}

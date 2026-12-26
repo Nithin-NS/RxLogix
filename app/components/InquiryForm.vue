@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { inquirySchema, type Inquiry } from '~~/shared/inquiry'
 const props = defineProps<{ kind: Inquiry['kind']; resource?: string }>()
 const { words, locale, path } = useSite()
@@ -29,7 +30,7 @@ async function submit() {
 </script>
 <template>
   <form ref="element" class="demo-form inquiry-form" novalidate @submit.prevent="submit">
-    <p v-if="config.public.environment === 'development'" class="form-note">{{ words.draft }}</p>
+    <p v-if="demoContent(config)" class="form-note">{{ words.draft }}</p>
     <div v-for="f in (['name','email','organization'] as const)" :key="f" class="field">
       <label :for="'inquiry-' + f">{{ words[f] }}</label>
       <input :id="'inquiry-' + f" v-model="form[f]" :name="f" :type="f === 'email' ? 'email' : 'text'"

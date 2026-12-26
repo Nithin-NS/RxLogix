@@ -1,8 +1,9 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import {resourcePath} from '~~/shared/resources'
 defineProps<{full?:boolean}>()
 const {locale,path}=useSite()
-const local=useRuntimeConfig().public.environment==='development'
+const local=demoContent(useRuntimeConfig())
 const library=useResources()
 const example=computed(()=>local&&library.value.find(r=>r.development&&r.format==='case-studies'&&r.slug==='demo-case-studies-duplicate-review'))
 const weeks=[[120,92],[110,78],[140,104],[130,106]]

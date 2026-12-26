@@ -1,6 +1,6 @@
 import {refreshStock} from './refresh-stock.mjs'
 import {randomUUID} from 'node:crypto'
-import {mkdirSync,writeFileSync} from 'node:fs'
+import {copyFileSync,mkdirSync,writeFileSync} from 'node:fs'
 import {resolve} from 'node:path'
 import {atomic,cms,getRow,put,rows,initialized} from '../server/services/cms.ts'
 import {inbox} from '../shared/admin.ts'
@@ -14,7 +14,7 @@ if(!initialized())throw Error('Run npm run seed first')
 const root=resolve(process.env.RX_CMS_DIR||'.data')
 const directory=resolve(root,'uploads/articles')
 const edition='editorial_demo_v1'
-const now=new Date()
+const now=new Date(process.env.RX_DEMO_DATE || Date.now())
 const date=days=>new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+days,14)).toISOString()
 const formats=['insights','news','events','webinars','case-studies','publications','podcasts']
 const names=['Case matching','Periodic reporting','Signal monitoring','Device service history','Exchange monitoring','Quality sampling','Product mapping','Review queues','Document publishing','Partner calendars']
@@ -84,7 +84,12 @@ function populate(images){
    const media={}
    if(['insights','news'].includes(format)){
     const uuid=randomUUID()
-    writeFileSync(resolve(directory,uuid),images[i][format],{flag:'wx'})
+    if(process.env.RX_DEMO_DATE){
+     // Keep the reference artwork and cached thumbnails identical across Windows and Linux.
+     const base=resolve('infrastructure/fixtures/demo-art','demo-'+format+'-'+key)
+     copyFileSync(base+'.webp',resolve(directory,uuid))
+     copyFileSync(base+'.card.webp',resolve(directory,uuid+'.card.webp'))
+    }else writeFileSync(resolve(directory,uuid),images[i][format],{flag:'wx'})
     put('article_images',{uuid,section:format,type:'image/webp',member:0})
     media.featured='/api/admin/pictures/'+uuid
     media.featuredAlt=names[i]+' · '+productName
@@ -132,7 +137,7 @@ function populate(images){
 if(!getRow(edition,1)){
  mkdirSync(directory,{recursive:true})
  const images=[]
- for(let i=0;i<topics.length;i++)images.push({insights:await cover(i,false),news:await cover(i,true)})
+ if(!process.env.RX_DEMO_DATE)for(let i=0;i<topics.length;i++)images.push({insights:await cover(i,false),news:await cover(i,true)})
  const backup=resolve(root,'before-demo-'+Date.now()+'.sqlite')
  cms().prepare('VACUUM INTO ?').run(backup)
  console.log('Local snapshot',backup)

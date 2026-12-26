@@ -23,7 +23,10 @@ export default defineNuxtConfig({
       inline: ['sanitize-html', 'html-to-text', '@selderee/plugin-htmlparser2', 'htmlparser2', 'domhandler', 'domutils', 'dom-serializer', 'domelementtype', 'entities', 'escape-string-regexp'],
     },
     compressPublicAssets: { gzip: true, brotli: true },
-    serverAssets: [{ baseName: 'development-media', dir: './infrastructure/fixtures/media' }],
+    serverAssets: [
+      { baseName: 'development-media', dir: './infrastructure/fixtures/media' },
+      ...(process.env.RX_PREVIEW_ASSETS ? [{ baseName: 'demo', dir: process.env.RX_PREVIEW_ASSETS }] : []),
+    ],
   },
   runtimeConfig: {
     databaseUrl: '',
@@ -38,7 +41,8 @@ export default defineNuxtConfig({
     meiliUrl: '',
     meiliKey: '',
     cmsWebhookSecret: '',
-    public: { siteUrl: 'http://localhost:3000', environment: 'staging', performanceMonitoring: false },
+    public: { siteUrl: 'http://localhost:3000', environment: 'staging', performanceMonitoring: false,
+      seededPreview: Boolean(process.env.RX_PREVIEW_ASSETS) },
   },
   $development: { runtimeConfig: { public: { environment: 'development' } } },
   routeRules: {

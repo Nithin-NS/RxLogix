@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { ArrowUpRight, ArrowRight } from '@lucide/vue'
 import { groups, groupKeys, productPath, domainPath } from '~~/shared/registry'
 import type { CompanyEntry } from '~~/shared/company'
@@ -21,10 +22,10 @@ const { productApproved } = useCatalogApproval()
 const domains = computed(() => catalog.value.domains)
 const coreProducts = computed(() => catalog.value.products.filter(p => ['pv-case-management','pv-reports','pv-signal'].includes(p.slug)))
 const config = useRuntimeConfig()
-const showAI = computed(() => config.public.environment === 'development' || company.value.some(c => c.kind === 'ai-example' && c.slug === 'example-01'))
+const showAI = computed(() => demoContent(config) || company.value.some(c => c.kind === 'ai-example' && c.slug === 'example-01'))
 const brandFilm = computed(() => resources.value.find(r => r.format === 'film' && r.media?.type === 'video/mp4'))
-const poster = computed(() => display?.value?.image || brandFilm.value?.media?.poster || (config.public.environment === 'development' ? '/media/reviewer.webp' : ''))
-const showFilm = computed(() => config.public.environment === 'development' || Boolean(brandFilm.value))
+const poster = computed(() => display?.value?.image || brandFilm.value?.media?.poster || (demoContent(config) ? '/media/reviewer.webp' : ''))
+const showFilm = computed(() => demoContent(config) || Boolean(brandFilm.value))
 const latest = computed(() => resources.value.filter(r => r.format !== 'film' && Date.parse(r.date)<=Date.now() && r.format!=='events').slice(0,3))
 </script>
 
@@ -65,7 +66,7 @@ const latest = computed(() => resources.value.filter(r => r.format !== 'film' &&
         <NuxtLink :to="path('/platform/')" class="inline-link">{{ words.explore }} <ArrowRight :size="17" /></NuxtLink></div>
       <div class="task-grid">
         <NuxtLink v-for="p in coreProducts" :key="p.slug" :to="path(productPath(p))" class="task-link">
-          <div v-if="config.public.environment==='development'" class="photo-tile" aria-hidden="true"/><TaskVisual v-else :group="p.group" />
+          <div v-if="demoContent(config)" class="photo-tile" aria-hidden="true"/><TaskVisual v-else :group="p.group" />
           <div class="task-copy"><div><h3>{{ words[p.group] }}</h3><span class="product-name">{{ p.name }}</span></div><ArrowUpRight :size="21" /></div>
           <p v-if="productApproved(p.slug)">{{ p.benefit[locale] }}</p>
         </NuxtLink>

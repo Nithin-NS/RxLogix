@@ -1,3 +1,4 @@
+import { demoContent } from '../../../shared/demo'
 const types: Record<string, string> = {
   'development-film.mp4': 'video/mp4', 'signal-webinar.mp4': 'video/mp4',
   'development-podcast.mp3': 'audio/mpeg', 'film-poster.svg': 'image/svg+xml',
@@ -7,7 +8,7 @@ const types: Record<string, string> = {
 }
 export default defineEventHandler(async event => {
   const file = getRouterParam(event, 'file') || ''
-  if (useRuntimeConfig(event).public.environment !== 'development' || !types[file]) throw createError({ statusCode: 404 })
+  if (!demoContent(useRuntimeConfig(event)) || !types[file]) throw createError({ statusCode: 404 })
   const raw = await useStorage('assets:development-media').getItemRaw<Uint8Array | string>(file)
   if (!raw) throw createError({ statusCode: 404 })
   const bytes = typeof raw === 'string' ? new TextEncoder().encode(raw) : Uint8Array.from(raw)

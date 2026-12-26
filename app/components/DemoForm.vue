@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 const catalog=useCatalog()
 const products=computed(()=>catalog.value.products)
 const domains=computed(()=>catalog.value.domains)
@@ -63,7 +64,7 @@ async function submit() {
   <div class="shell form-page">
     <Breadcrumbs :parent="words.contact" parent-path="/contact/" :title="words.demo" />
     <div class="form-layout">
-      <div><h1>{{ words.demo }}</h1><p class="lead">{{ words.closingText }}</p><p v-if="config.public.environment === 'development'" class="form-note">{{ words.draft }}</p>
+      <div><h1>{{ words.demo }}</h1><p class="lead">{{ words.closingText }}</p><p v-if="demoContent(config)" class="form-note">{{ words.draft }}</p>
         <div class="simple-links"><NuxtLink :to="path('/privacy/')">{{ words.privacy }}</NuxtLink><NuxtLink :to="path('/safety-reporting/')">{{ words.safety }}</NuxtLink></div>
       </div>
       <form ref="formElement" class="demo-form" novalidate @submit.prevent="submit">

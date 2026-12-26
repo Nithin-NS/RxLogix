@@ -1,10 +1,11 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { LayoutDashboard, Files, ChartNoAxesCombined, Check, Layers } from '@lucide/vue'
 import type { Product } from '~~/shared/registry'
 import { examples } from '~~/shared/examples'
 defineProps<{ product: Product }>()
 const { locale, words } = useSite()
-const development = useRuntimeConfig().public.environment === 'development'
+const development = demoContent(useRuntimeConfig())
 </script>
 <template>
   <div class="safety-frame" :data-tone="product.group">

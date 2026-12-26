@@ -1,3 +1,4 @@
+import { demoContent } from '../../shared/demo'
 import {displayOf} from '../../shared/display'
 import {siteZone} from './site-zone'
 import {isoTime} from '../../shared/publishing'
@@ -21,7 +22,7 @@ const itemSchema = z.object({
 type Item = z.infer<typeof itemSchema>
 export interface ContentConfig { public: { environment: string } }
 export async function readContent(config: ContentConfig): Promise<Resource[]> {
-  const development = config.public.environment === 'development'
+  const development = demoContent(config)
   if (!initialized()) return getResources(development)
   const raw = rows('content_items')
   const zone=siteZone()

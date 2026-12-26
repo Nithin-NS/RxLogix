@@ -1,9 +1,11 @@
+import { demoContent } from '../../../shared/demo'
 import { findPicture,sendPicture } from '../../services/pictures'
 import { resourceKinds } from '../../../shared/admin'
 import { articlePrefix,parseArticle,pictureIds } from '../../../shared/article'
 export default defineEventHandler(async event=>{
+  if(!demoContent(useRuntimeConfig(event)))throw createError({statusCode:404})
   const p=findPicture(getRouterParam(event,'id')||'')
-  if(!p||useRuntimeConfig(event).public.environment!=='development')throw createError({statusCode:404})
+  if(!p)throw createError({statusCode:404})
   // Check the same public projections as the website on every request, including expiry and office visibility.
   const bodies:unknown[]=[]
   const featured=(entry:import('../../../shared/display').Illustrated)=>entry.display?.image==='/api/pictures/'+p.uuid

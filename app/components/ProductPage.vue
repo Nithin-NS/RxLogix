@@ -1,11 +1,12 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { ArrowRight, ArrowUpRight, ChevronDown } from '@lucide/vue'
 import { findProduct, productPath, groups, type Product } from '~~/shared/registry'
 import type { CatalogOverrides } from '~~/shared/catalog'
 import { resourcePath } from '~~/shared/resources'
 const props = defineProps<{ product: Product }>()
 const { locale, words, path } = useSite()
-const development = useRuntimeConfig().public.environment === 'development'
+const development = demoContent(useRuntimeConfig())
 const overrides = useState<CatalogOverrides>('catalog-overrides', () => ({ products: [], domains: [] }))
 const approved = computed(() => development || overrides.value.products.some(p => p.slug === props.product.slug))
 const { track } = useAnalytics()

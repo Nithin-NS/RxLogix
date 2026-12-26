@@ -91,3 +91,7 @@ Upcoming webinars and events share the registration form, calendar download and 
 ## npm and Vercel verification
 
 Standardized the project on npm and Node 24. Updated dependencies within compiler and runtime compatibility, restored the Nuxt CLI and bundled HTML parsers with their consumers. The hosted build excludes demo initialization and local translation setup. Fixed two editor textarea type errors and the Windows Vercel junction failure. Added the [Neon setup guide](vercel-neon.md) and a packaged function check to CI. The 113 requirement statuses and external approvals remain unchanged. Hosted CMS storage, remote admin access and live delivery remain open.
+
+## Seeded Vercel previews
+
+The Vercel build now supports the local demo edition on staging. It runs both generators in isolation and packages a read-only selection of content and images. The demo edition fixes the original reference date and reproduces selected changes to public copy, settings and artwork. The staging flag does not enable local administration, the safety simulator or local delivery. No database migration, customer contact or deployment occurred. No change to the 113 requirement statuses or external approvals.

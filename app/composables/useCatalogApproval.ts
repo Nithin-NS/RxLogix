@@ -1,6 +1,7 @@
+import { demoContent } from '../../shared/demo'
 import type { CatalogOverrides } from '~~/shared/catalog'
 export function useCatalogApproval() {
-  const development = useRuntimeConfig().public.environment === 'development'
+  const development = demoContent(useRuntimeConfig())
   const overrides = useState<CatalogOverrides>('catalog-overrides', () => ({ products: [], domains: [] }))
   return {
     productApproved: (slug: string) => development || overrides.value.products.some(p => p.slug === slug),

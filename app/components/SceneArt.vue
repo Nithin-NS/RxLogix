@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 const props = defineProps<{ topic: string; record?: string }>()
 const kind = computed(() => props.topic.split('/').filter(Boolean)[0] || 'platform')
 const variants: Record<string, number[]> = {
@@ -12,7 +13,7 @@ const photo = computed(() => useDevelopmentPhotos && (
   ['company','locations','leadership','contact'].includes(kind.value) ||
   (props.record && ['news','insights','events','case-studies'].includes(kind.value) && seed.value%3===0)
 ))
-const useDevelopmentPhotos = useRuntimeConfig().public.environment === 'development'
+const useDevelopmentPhotos = demoContent(useRuntimeConfig())
 const source = computed(() => {
   const choices = variants[kind.value] || [1,2,5,6]
   return '/covers/'+choices[seed.value%choices.length]+'-'+(Math.floor(seed.value/choices.length)%4)+'.webp'

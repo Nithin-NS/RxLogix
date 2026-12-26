@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-24T18:23:53.819Z",
+  "homepage": {
+    "metaTitle": "You discover medicines. We power drug safety. | RxLogix",
+    "metaDescription": "Manage safety cases, prepare reports and detect signals in one connected platform.",
+    "metaTitleJa": "医薬品の発見を、私たちは安全性の面から支えます。 | RxLogix",
+    "metaDescriptionJa": "一つのプラットフォームで安全性症例を管理し、報告書を作成し、シグナルを検出します。"
+  },
+  "locations": [
+    {
+      "legacy_slug": "example-japan-office",
+      "title": "Japan office"
+    },
+    {
+      "legacy_slug": "example-india-office",
+      "title": "India office"
+    }
+  ],
+  "job_posts": [
+    {
+      "legacy_slug": "workflow-editor",
+      "title": "workflow editor",
+      "description": "clarity of example workflow content."
+    },
+    {
+      "legacy_slug": "platform-reviewer",
+      "title": "Platform reviewer",
+      "description": "product workflows."
+    }
+  ],
+  "content_items": [
+    {
+      "slug": "reporting-workflow-notes",
+      "locale": "en",
+      "body": "rx-doc:1:{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"test data\"}]}]}"
+    }
+  ]
+}

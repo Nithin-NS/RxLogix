@@ -1,3 +1,4 @@
+import { demoContent } from '../../../shared/demo'
 import {readContent} from '../../services/content'
 import {parseArticle,type Block} from '../../../shared/article'
 function words(node:Block):string{return node.text||node.content?.map(words).join(node.type==='paragraph'?'':'\n')||''}
@@ -5,7 +6,7 @@ const escape=(s:string)=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replac
 export default defineEventHandler(async event=>{
   const slug=getRouterParam(event,'slug')||''
   const config=useRuntimeConfig(event)
-  if(config.public.environment!=='development'||!/^demo-publications-[a-z0-9-]+$/.test(slug))throw createError({statusCode:404})
+  if(!demoContent(config)||!/^demo-publications-[a-z0-9-]+$/.test(slug))throw createError({statusCode:404})
   const r=(await readContent(config)).find(r=>r.slug===slug&&r.format==='publications'&&r.development)
   if(!r)throw createError({statusCode:404})
   const l=getQuery(event).locale==='ja'?'ja':'en'

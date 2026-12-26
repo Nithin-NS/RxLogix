@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { trainingCases } from '~~/shared/scenarios'
 import { ArrowRight, ArrowUpRight } from '@lucide/vue'
 import { domainPath, productPath, findProduct, type Domain } from '~~/shared/registry'
@@ -9,7 +10,7 @@ const route = useRoute()
 const router = useRouter()
 const catalog = useCatalog()
 const { domainApproved, productApproved } = useCatalogApproval()
-const development = useRuntimeConfig().public.environment === 'development'
+const development = demoContent(useRuntimeConfig())
 const overrides = useState<CatalogOverrides>('catalog-overrides', () => ({ products: [], domains: [] }))
 const approved = computed(() => development || overrides.value.domains.some(d => d.slug === props.domain?.slug))
 const domains = computed(() => catalog.value.domains)

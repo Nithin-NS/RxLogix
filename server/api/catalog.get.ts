@@ -1,3 +1,4 @@
+import { demoContent } from '../../shared/demo'
 import { removedPages } from '../services/removed-pages'
 import { rows, initialized } from '../services/cms'
 import { isPublic } from '../../shared/publication'
@@ -13,7 +14,7 @@ export default defineEventHandler(async event => {
   const raw = rows<import('../../shared/publication').Publication & {slug:string,kind:string,product:string,alt_text:string} & Record<string,unknown>>('content_items')
   const rawClaims = rows('claims')
   const claims = new Map((Array.isArray(rawClaims) ? rawClaims : []).map(c => [String(c.id), { ...c, id: String(c.id) }]))
-  const items = (Array.isArray(raw) ? raw : []).filter(i => isPublic(i, claims, config.public.environment === 'development'))
+  const items = (Array.isArray(raw) ? raw : []).filter(i => isPublic(i, claims, demoContent(config)))
   for (const en of items.filter(i => i.locale === 'en')) {
     const ja = items.find(i => i.translation_key === en.translation_key && i.locale === 'ja' && i.kind === en.kind)
     if (!ja || typeof en.title !== 'string' || typeof ja.title !== 'string' || typeof en.summary !== 'string' || typeof ja.summary !== 'string' || typeof en.body !== 'string' || typeof ja.body !== 'string') continue

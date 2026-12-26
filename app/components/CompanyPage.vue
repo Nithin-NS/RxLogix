@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { DialogRoot, DialogTrigger, DialogPortal, DialogOverlay, DialogContent, DialogTitle, DialogDescription, DialogClose } from 'reka-ui'
 import { MapPin, ArrowUpRight } from '@lucide/vue'
 import { companyPages } from '~~/shared/registry'
@@ -32,7 +33,7 @@ function filter(key: string, value: string) {
 const careers = computed(()=>slug.value==='careers' && !detailSlug.value)
 const display=inject<ComputedRef<import('~~/shared/display').Display|undefined>>('pageDisplay')
 const listings = computed(()=>careers.value ? [...visible.value].sort((a,b)=>(a.details.en.team||'').localeCompare(b.details.en.team||'')) : visible.value)
-const local = useRuntimeConfig().public.environment === 'development'
+const local = demoContent(useRuntimeConfig())
 const demoProfiles = ['example-reviewer', ...['duplicate-review','report-cutoff','signal-context','device-history','exchange-receipts','quality-sampling','product-dictionary','review-ownership','version-control','partner-calendar'].map(key=>'demo-profile-'+key)]
 function portrait(p:CompanyEntry) {
   const i = demoProfiles.indexOf(p.slug)

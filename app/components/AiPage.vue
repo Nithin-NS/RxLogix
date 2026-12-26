@@ -1,8 +1,9 @@
 <script setup lang="ts">
+import { demoContent } from '../../shared/demo'
 import { coreProducts, productPath, groups } from '~~/shared/registry'
 import type { CompanyEntry } from '~~/shared/company'
 const { current, locale, words, path } = useSite()
-const development = useRuntimeConfig().public.environment === 'development'
+const development = demoContent(useRuntimeConfig())
 const company = useState<CompanyEntry[]>('company-content', () => [])
 const approved = computed(() => company.value.filter(c => c.kind === (agents.value ? 'ai-agent' : 'ai-example') &&
   (!agents.value || c.details.en.workflow === selected.value)))

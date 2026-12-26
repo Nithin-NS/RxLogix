@@ -3,6 +3,10 @@ import { existsSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 export type Row = Record<string, unknown>
+let snapshot: Record<string, Row[]> | undefined
+export function loadDemoSnapshot(records: Record<string, Row[]>) {
+  snapshot = records
+}
 let connection: DatabaseSync | undefined
 export function cms() {
   if (!connection) {
@@ -24,9 +28,11 @@ export function cms() {
   return connection
 }
 export function rows<T = Row>(section: string): T[] {
+  if (snapshot) return structuredClone(snapshot[section] || []) as T[]
   return cms().prepare('SELECT data FROM active_records WHERE section=? ORDER BY id').all(section).map(r=>JSON.parse(String(r.data)))
 }
 export function getRow(section: string,id: number): Row | undefined {
+  if (snapshot) return structuredClone(snapshot[section]?.find(row => row.id === id))
   const r = cms().prepare('SELECT data FROM active_records WHERE section=? AND id=?').get(section,id)
   return r ? JSON.parse(String(r.data)) : undefined
 }
@@ -44,6 +50,7 @@ export function atomic<T>(fn:()=>T) {
   catch (error) { db.exec('ROLLBACK'); throw error }
 }
 export function initialized() {
+  if (snapshot) return true
   // Public requests on a read-only serverless deployment must not create a local database.
   if (!connection && !existsSync(resolve(process.env.RX_CMS_DIR || '.data', 'website.sqlite'))) return false
   return Boolean(getRow('migration',1))
